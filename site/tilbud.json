@@ -1,5 +1,5 @@
 {
- "generert": "2026-11-30T15:26:07.516005+00:00",
+ "generert": "2026-12-01T22:37:58.863673+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -45,7 +45,7 @@
    "feil": false,
    "tilbud": [
     {
-     "id": "HJ9r0jL83WsrUEzM8gl8F",
+     "id": "3gs2JPdJGSTE82PPcu5Gh",
      "navn": "Peppes Pizza",
      "beskrivelse": "et utvalg, 70–570 g\nFørpris 23,90–99,90\nUtvalget kan variere",
      "butikk": "Joker",
@@ -53,9 +53,9 @@
      "rabatt_prosent": 30,
      "fra": "2026-11-29T23:00:00+00:00",
      "til": "2026-12-05T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNtrKgimk%2Fp-replacement-9Pwunvh4-7.webp&w=300&x1r=0.505&x2r=0.958&y1r=0.548&y2r=0.942&s=211f8dff711f600dccf43f704f882988",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNtrKgimk%2Fp-replacement-9Pwunvh4-7.webp&w=1000&x1r=0.505&x2r=0.958&y1r=0.548&y2r=0.942&s=6d0f14a34b67b871e65d187c853d898b",
-     "url": "https://etilbudsavis.no/Joker?publication=NtrKgimk&offer=HJ9r0jL83WsrUEzM8gl8F"
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNtrKgimk%2Fp-replacement-qbUZtoIX-1.webp&w=300&x1r=0.27&x2r=0.5&y1r=0.61&y2r=0.93&s=a48b6e6788d994f0db7d1797fb81815e",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNtrKgimk%2Fp-replacement-qbUZtoIX-1.webp&w=1000&x1r=0.27&x2r=0.5&y1r=0.61&y2r=0.93&s=14c055416c5b59882078ecb23ec9e46e",
+     "url": "https://etilbudsavis.no/Joker?publication=NtrKgimk&offer=3gs2JPdJGSTE82PPcu5Gh"
     },
     {
      "id": "O3SouFlM6ENIOGUCP3pTl",
@@ -70,8 +70,8 @@
      "enhet": "kg",
      "fra": "2026-11-29T23:00:00+00:00",
      "til": "2026-12-06T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FL0U_kFjW%2Fp-replacement-LFT7C7-B-12.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.29&y2r=0.6&s=b75b98878841af4edf08477bca236a54",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FL0U_kFjW%2Fp-replacement-LFT7C7-B-12.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.29&y2r=0.6&s=a2245dcfa37882098a4a8a8ecc1eb860",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FL0U_kFjW%2Fp-replacement-KIoz26gU-13.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.29&y2r=0.6&s=9ba18856dbfd4b519dca290a327a6d52",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FL0U_kFjW%2Fp-replacement-KIoz26gU-13.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.29&y2r=0.6&s=4ef5366ee6232aafbada606369c884e2",
      "url": "https://etilbudsavis.no/KIWI?publication=L0U_kFjW&offer=O3SouFlM6ENIOGUCP3pTl"
     },
     {
@@ -85,8 +85,8 @@
      "enhet": "kg",
      "fra": "2026-11-29T23:00:00+00:00",
      "til": "2026-12-05T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FH0i2i3Ba%2Fp-replacement-q8O8eZzI-2.webp&w=300&x1r=0.07&x2r=0.47&y1r=0.55&y2r=0.75&s=c17689587567f280ae22aa5da4888c22",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FH0i2i3Ba%2Fp-replacement-q8O8eZzI-2.webp&w=1000&x1r=0.07&x2r=0.47&y1r=0.55&y2r=0.75&s=d03ab21761f465dafa206964969b5f44",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FH0i2i3Ba%2Fp-replacement-WMtlysL--2.webp&w=300&x1r=0.07&x2r=0.47&y1r=0.55&y2r=0.75&s=0441f541e42ef515b985f57a1bce8861",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FH0i2i3Ba%2Fp-replacement-WMtlysL--2.webp&w=1000&x1r=0.07&x2r=0.47&y1r=0.55&y2r=0.75&s=28fc599a53e50753e4b7809aa8372412",
      "url": "https://etilbudsavis.no/Coop-Mega?publication=H0i2i3Ba&offer=Hrd_xBuSgDSiTKu2Q6umw"
     }
    ]

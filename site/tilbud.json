@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-04T05:13:09.442846+00:00",
+ "generert": "2026-12-04T21:29:00.563015+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -24,7 +24,7 @@
    "feil": false,
    "tilbud": [
     {
-     "id": "w8Vh_bfKbdvLy22KJFApT",
+     "id": "ZEA5jJC7HHTW_4iy2Yzt5",
      "navn": "Sjokonøtt",
      "beskrivelse": "350 g Freia pr. stk 111,43/KG",
      "butikk": "Bunnpris",
@@ -34,9 +34,9 @@
      "enhet": "kg",
      "fra": "2026-11-29T23:00:00+00:00",
      "til": "2026-12-06T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FxuZln6F7%2Fp-replacement-1cEXNY2M-9.webp&w=300&x1r=0.462&x2r=0.596&y1r=0.462&y2r=0.621&s=797ad7b2f7c52d81fee5c5de2a9ce505",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FxuZln6F7%2Fp-replacement-1cEXNY2M-9.webp&w=1000&x1r=0.462&x2r=0.596&y1r=0.462&y2r=0.621&s=d7588029c67b3ffdadc1c24ebd4ac5e0",
-     "url": "https://etilbudsavis.no/Bunnpris?publication=xuZln6F7&offer=w8Vh_bfKbdvLy22KJFApT"
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FxuZln6F7%2Fp-replacement-1cEXNY2M-9.webp&w=300&x1r=0.463&x2r=0.596&y1r=0.466&y2r=0.62&s=b31cf7540026a348b90b044b3c9bff0c",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FxuZln6F7%2Fp-replacement-1cEXNY2M-9.webp&w=1000&x1r=0.463&x2r=0.596&y1r=0.466&y2r=0.62&s=83f9554a9eda5eeeeb75514ac7dbcec4",
+     "url": "https://etilbudsavis.no/Bunnpris?publication=xuZln6F7&offer=ZEA5jJC7HHTW_4iy2Yzt5"
     }
    ]
   },
@@ -47,14 +47,14 @@
     {
      "id": "HJ9r0jL83WsrUEzM8gl8F",
      "navn": "Peppes Pizza",
-     "beskrivelse": "et utvalg, 70–570 g\nFørpris 23,90–99,90\nUtvalget kan variere",
+     "beskrivelse": "et utvalg, 70–570 g Førpris 23,90–99,90 Utvalget kan variere",
      "butikk": "Joker",
      "farge": "#008c58",
      "rabatt_prosent": 30,
      "fra": "2026-11-29T23:00:00+00:00",
      "til": "2026-12-05T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNtrKgimk%2Fp-replacement-qbUZtoIX-6.webp&w=300&x1r=0.497&x2r=0.963&y1r=0.095&y2r=0.535&s=2f31ee668db33c218e1cb679f78b7ca7",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNtrKgimk%2Fp-replacement-qbUZtoIX-6.webp&w=1000&x1r=0.497&x2r=0.963&y1r=0.095&y2r=0.535&s=60a5b84b1cf7d047fe4337e713dfd7c0",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNtrKgimk%2Fp-replacement-IlLELZM3-6.webp&w=300&x1r=0.495&x2r=0.96&y1r=0.54&y2r=0.95&s=a94f18ac2085395863439fa71b31798b",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNtrKgimk%2Fp-replacement-IlLELZM3-6.webp&w=1000&x1r=0.495&x2r=0.96&y1r=0.54&y2r=0.95&s=4534b35ed8502c498b8112f0e0ee62c9",
      "url": "https://etilbudsavis.no/Joker?publication=NtrKgimk&offer=HJ9r0jL83WsrUEzM8gl8F"
     },
     {
@@ -70,8 +70,8 @@
      "enhet": "kg",
      "fra": "2026-11-29T23:00:00+00:00",
      "til": "2026-12-06T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FL0U_kFjW%2Fp-replacement-KIoz26gU-13.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.29&y2r=0.6&s=9ba18856dbfd4b519dca290a327a6d52",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FL0U_kFjW%2Fp-replacement-KIoz26gU-13.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.29&y2r=0.6&s=4ef5366ee6232aafbada606369c884e2",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FL0U_kFjW%2Fp-replacement-91Qnm1Lp-12.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.29&y2r=0.6&s=12dc9879b7eb34b41ed4cd6bd9567a5e",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FL0U_kFjW%2Fp-replacement-91Qnm1Lp-12.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.29&y2r=0.6&s=a321be66c91b1225b23cbfe125a9c57b",
      "url": "https://etilbudsavis.no/KIWI?publication=L0U_kFjW&offer=O3SouFlM6ENIOGUCP3pTl"
     },
     {

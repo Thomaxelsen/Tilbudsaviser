@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-03T03:48:41.095841+00:00",
+ "generert": "2026-12-04T05:13:09.442846+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -34,8 +34,8 @@
      "enhet": "kg",
      "fra": "2026-11-29T23:00:00+00:00",
      "til": "2026-12-06T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FxuZln6F7%2Fp-replacement-2S4GsgFw-9.webp&w=300&x1r=0.462&x2r=0.596&y1r=0.462&y2r=0.621&s=4e7e2744a81505476a4612e4dc974191",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FxuZln6F7%2Fp-replacement-2S4GsgFw-9.webp&w=1000&x1r=0.462&x2r=0.596&y1r=0.462&y2r=0.621&s=33f7f27824eeec22b89f70e1b02b485c",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FxuZln6F7%2Fp-replacement-1cEXNY2M-9.webp&w=300&x1r=0.462&x2r=0.596&y1r=0.462&y2r=0.621&s=797ad7b2f7c52d81fee5c5de2a9ce505",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FxuZln6F7%2Fp-replacement-1cEXNY2M-9.webp&w=1000&x1r=0.462&x2r=0.596&y1r=0.462&y2r=0.621&s=d7588029c67b3ffdadc1c24ebd4ac5e0",
      "url": "https://etilbudsavis.no/Bunnpris?publication=xuZln6F7&offer=w8Vh_bfKbdvLy22KJFApT"
     }
    ]
@@ -116,7 +116,7 @@
    "feil": false,
    "tilbud": [
     {
-     "id": "_duV4ZZya1hCjtWdFTKTY",
+     "id": "--Rkm1PuS2yfaGM3QHsV7",
      "navn": "Meierismør",
      "beskrivelse": "Tine, 500 g, 89,80 pr. kg",
      "butikk": "REMA 1000",
@@ -128,9 +128,9 @@
      "enhet": "kg",
      "fra": "2026-11-29T23:00:00+00:00",
      "til": "2026-12-05T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FIZqhIpLl%2Fp-replacement--24HMjl0-22.webp&w=300&x1r=0.21&x2r=0.51&y1r=0.14&y2r=0.39&s=c7330ea839a0554d4c4c1a989fbf448f",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FIZqhIpLl%2Fp-replacement--24HMjl0-22.webp&w=1000&x1r=0.21&x2r=0.51&y1r=0.14&y2r=0.39&s=f79f8ff199b5cbc2f02913443d06f541",
-     "url": "https://etilbudsavis.no/REMA-1000?publication=IZqhIpLl&offer=_duV4ZZya1hCjtWdFTKTY"
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FIZqhIpLl%2Fp-replacement--24HMjl0-6.webp&w=300&x1r=0.55&x2r=0.95&y1r=0.215&y2r=0.39&s=2c4535d6861f92328f666b2902387fae",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FIZqhIpLl%2Fp-replacement--24HMjl0-6.webp&w=1000&x1r=0.55&x2r=0.95&y1r=0.215&y2r=0.39&s=559d40f30bb2c1b83ceb41c8c794efc7",
+     "url": "https://etilbudsavis.no/REMA-1000?publication=IZqhIpLl&offer=--Rkm1PuS2yfaGM3QHsV7"
     },
     {
      "id": "f3Jf1fzREdaBn1EJA2OPH",
@@ -143,8 +143,8 @@
      "enhet": "kg",
      "fra": "2026-11-29T23:00:00+00:00",
      "til": "2026-12-06T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fs6oQX8Lk%2Fp-replacement-Nczi_43D-18.webp&w=300&x1r=0.53&x2r=0.9&y1r=0.39&y2r=0.65&s=2f0628ddec19bf4a022127d79383dc44",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fs6oQX8Lk%2Fp-replacement-Nczi_43D-18.webp&w=1000&x1r=0.53&x2r=0.9&y1r=0.39&y2r=0.65&s=42238275bf05df42c28477434cc397f1",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fs6oQX8Lk%2Fp-replacement-j0nieV88-18.webp&w=300&x1r=0.53&x2r=0.9&y1r=0.39&y2r=0.65&s=9293857a968707b874aec920db069fc2",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fs6oQX8Lk%2Fp-replacement-j0nieV88-18.webp&w=1000&x1r=0.53&x2r=0.9&y1r=0.39&y2r=0.65&s=f0becde2ce0d87f4aa1a779e0044587f",
      "url": "https://etilbudsavis.no/Extra?publication=s6oQX8Lk&offer=f3Jf1fzREdaBn1EJA2OPH"
     },
     {

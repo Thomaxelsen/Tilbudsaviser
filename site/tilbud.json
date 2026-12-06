@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-05T13:19:35.014258+00:00",
+ "generert": "2026-12-06T13:28:54.206713+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -24,6 +24,21 @@
    "feil": false,
    "tilbud": [
     {
+     "id": "PLPrNmq9o1dsBebjlKzXh",
+     "navn": "Sjokonøtt",
+     "beskrivelse": "350 g Freia pr. stk\n111,43/KG",
+     "butikk": "Bunnpris",
+     "farge": "#fff200",
+     "pris": 39,
+     "enhetspris": 111.43,
+     "enhet": "kg",
+     "fra": "2026-12-06T23:00:00+00:00",
+     "til": "2026-12-13T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fexo0mppb%2Fp-7.webp&w=300&x1r=0.458&x2r=0.598&y1r=0.458&y2r=0.608&s=7c282cf913314578b19d25b68a9c14af",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fexo0mppb%2Fp-7.webp&w=1000&x1r=0.458&x2r=0.598&y1r=0.458&y2r=0.608&s=115b613fbe4adc1484d01d56a0454841",
+     "url": "https://etilbudsavis.no/Bunnpris?publication=exo0mppb&offer=PLPrNmq9o1dsBebjlKzXh"
+    },
+    {
      "id": "ZEA5jJC7HHTW_4iy2Yzt5",
      "navn": "Sjokonøtt",
      "beskrivelse": "350 g Freia pr. stk 111,43/KG",
@@ -45,19 +60,6 @@
    "feil": false,
    "tilbud": [
     {
-     "id": "HJ9r0jL83WsrUEzM8gl8F",
-     "navn": "Peppes Pizza",
-     "beskrivelse": "et utvalg, 70–570 g Førpris 23,90–99,90 Utvalget kan variere",
-     "butikk": "Joker",
-     "farge": "#008c58",
-     "rabatt_prosent": 30,
-     "fra": "2026-11-29T23:00:00+00:00",
-     "til": "2026-12-05T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNtrKgimk%2Fp-replacement-IlLELZM3-6.webp&w=300&x1r=0.495&x2r=0.96&y1r=0.54&y2r=0.95&s=a94f18ac2085395863439fa71b31798b",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNtrKgimk%2Fp-replacement-IlLELZM3-6.webp&w=1000&x1r=0.495&x2r=0.96&y1r=0.54&y2r=0.95&s=4534b35ed8502c498b8112f0e0ee62c9",
-     "url": "https://etilbudsavis.no/Joker?publication=NtrKgimk&offer=HJ9r0jL83WsrUEzM8gl8F"
-    },
-    {
      "id": "O3SouFlM6ENIOGUCP3pTl",
      "navn": "Peppes pizza",
      "beskrivelse": "570 g, Triple meat, fryst, pr. kg 70,00",
@@ -75,19 +77,36 @@
      "url": "https://etilbudsavis.no/KIWI?publication=L0U_kFjW&offer=O3SouFlM6ENIOGUCP3pTl"
     },
     {
-     "id": "Hrd_xBuSgDSiTKu2Q6umw",
+     "id": "JMO-fNHU9T0NZu9MjGqdY",
      "navn": "Peppes pizza",
-     "beskrivelse": "550/570 g. Pr pk. Pr kg fra 122,63 Førpris fra 84,90-95,90. Spar opptil 27%",
-     "butikk": "Coop Mega",
-     "farge": "#004e48",
-     "pris": 69.9,
-     "enhetspris": 127.09,
+     "beskrivelse": "570 g, Triple meat, fryst, pr. kg 70,00",
+     "butikk": "KIWI",
+     "farge": "#50b848",
+     "pris": 39.9,
+     "forpris": 67.9,
+     "rabatt_prosent": 41,
+     "enhetspris": 70.0,
      "enhet": "kg",
-     "fra": "2026-11-29T23:00:00+00:00",
-     "til": "2026-12-05T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FH0i2i3Ba%2Fp-replacement-WMtlysL--2.webp&w=300&x1r=0.07&x2r=0.47&y1r=0.55&y2r=0.75&s=0441f541e42ef515b985f57a1bce8861",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FH0i2i3Ba%2Fp-replacement-WMtlysL--2.webp&w=1000&x1r=0.07&x2r=0.47&y1r=0.55&y2r=0.75&s=28fc599a53e50753e4b7809aa8372412",
-     "url": "https://etilbudsavis.no/Coop-Mega?publication=H0i2i3Ba&offer=Hrd_xBuSgDSiTKu2Q6umw"
+     "fra": "2026-12-06T23:00:00+00:00",
+     "til": "2026-12-13T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-13.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=4b309b3990b172a8f6e9a09200b86ee2",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-13.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=66d6492ebe5d12393f236b164c991148",
+     "url": "https://etilbudsavis.no/KIWI?publication=2xKBw9lD&offer=JMO-fNHU9T0NZu9MjGqdY"
+    },
+    {
+     "id": "ZRJPgs7snjOmtvWH3oETJ",
+     "navn": "Peppes pizza",
+     "beskrivelse": "500-570g, utvalgte varianter (105,10-119,80/kg)",
+     "butikk": "MENY",
+     "farge": "#dd233d",
+     "pris": 59.9,
+     "enhetspris": 119.8,
+     "enhet": "kg",
+     "fra": "2026-12-06T23:00:00+00:00",
+     "til": "2026-12-12T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FnEX1-V7l%2Fp-7.webp&w=300&x1r=0.74&x2r=0.97&y1r=0.525&y2r=0.742&s=8021eea8bb6089181defa7ab09b429cb",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FnEX1-V7l%2Fp-7.webp&w=1000&x1r=0.74&x2r=0.97&y1r=0.525&y2r=0.742&s=0dee00731848735eb1bb944efade0029",
+     "url": "https://etilbudsavis.no/MENY?publication=nEX1-V7l&offer=ZRJPgs7snjOmtvWH3oETJ"
     }
    ]
   },
@@ -109,12 +128,90 @@
   {
    "navn": "Eplejuice",
    "feil": false,
-   "tilbud": []
+   "tilbud": [
+    {
+     "id": "OV7A-rJx_OESNWE4TNaMy",
+     "navn": "Askim/rørosbakeren",
+     "beskrivelse": "Sprudlende eplemost, ripsgelé jordbærsyltetøy og kjeks. Perfekt gave til den matglade!\n4PK, EPLEMOST/RIPSGELÉ/ JORDBÆRSYLTETØY/KNEKKS KJEKS",
+     "butikk": "MENY",
+     "farge": "#dd233d",
+     "pris": 299,
+     "fra": "2026-12-06T23:00:00+00:00",
+     "til": "2026-12-12T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FnEX1-V7l%2Fp-6.webp&w=300&x1r=0.34&x2r=0.65&y1r=0.57&y2r=0.76&s=8db0954be2911271657b16f5c7c33e8b",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FnEX1-V7l%2Fp-6.webp&w=1000&x1r=0.34&x2r=0.65&y1r=0.57&y2r=0.76&s=329ae135c0ca92cc94fa4fde8265f886",
+     "url": "https://etilbudsavis.no/MENY?publication=nEX1-V7l&offer=OV7A-rJx_OESNWE4TNaMy"
+    },
+    {
+     "id": "Qcvbyu48IuM7gxfyaNDqa",
+     "navn": "Sunniva eplejuice original",
+     "beskrivelse": "1 l. Pr stk\nFørpris 28,90",
+     "butikk": "Coop Prix",
+     "farge": "#f5be45",
+     "pris": 24.9,
+     "forpris": 28.9,
+     "rabatt_prosent": 14,
+     "enhetspris": 24.9,
+     "enhet": "l",
+     "fra": "2026-12-06T23:00:00+00:00",
+     "til": "2026-12-13T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=300&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.7&s=39a967ae6a6fd9cd605384e30f71bda2",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=1000&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.7&s=475bcffb3a6fa65a5095d7edc3a759ca",
+     "url": "https://etilbudsavis.no/Coop-Prix?publication=FNSX_mhW&offer=Qcvbyu48IuM7gxfyaNDqa"
+    },
+    {
+     "id": "1AGSeqqaOxyoHln0m0n8d",
+     "navn": "Sunniva eplejuice original",
+     "beskrivelse": "1 l. Pr stk\nFørpris fra 39,90",
+     "butikk": "Coop Prix",
+     "farge": "#f5be45",
+     "pris": 34.9,
+     "enhetspris": 34.9,
+     "enhet": "l",
+     "fra": "2026-12-06T23:00:00+00:00",
+     "til": "2026-12-13T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=300&x1r=0.05&x2r=0.38&y1r=0.69&y2r=0.98&s=80d2f9530f0c5cdebb38b6208ca9ae88",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=1000&x1r=0.05&x2r=0.38&y1r=0.69&y2r=0.98&s=2619e805d49035b3caa29904933efa86",
+     "url": "https://etilbudsavis.no/Coop-Prix?publication=FNSX_mhW&offer=1AGSeqqaOxyoHln0m0n8d"
+    }
+   ]
   },
   {
    "navn": "Smør",
    "feil": false,
    "tilbud": [
+    {
+     "id": "gsNj5u_8Pos5v4AKnA9xx",
+     "navn": "Tine meierismør",
+     "beskrivelse": "Normalsaltet. 500 g. Pr pk Pr kg 89,80",
+     "butikk": "Extra",
+     "farge": "#d23732",
+     "pris": 44.9,
+     "enhetspris": 89.8,
+     "enhet": "kg",
+     "fra": "2026-12-06T23:00:00+00:00",
+     "til": "2026-12-13T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKNhPJQp3%2Fp-17.webp&w=300&x1r=0.536&x2r=0.902&y1r=0.404&y2r=0.652&s=d86f3fc24352661fb2ec048df266ec67",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKNhPJQp3%2Fp-17.webp&w=1000&x1r=0.536&x2r=0.902&y1r=0.404&y2r=0.652&s=40ff5d52c0b65226418d0a6e7beb1b84",
+     "url": "https://etilbudsavis.no/Extra?publication=KNhPJQp3&offer=gsNj5u_8Pos5v4AKnA9xx"
+    },
+    {
+     "id": "--Rkm1PuS2yfaGM3QHsV7",
+     "navn": "Meierismør",
+     "beskrivelse": "Tine, 500 g, 89,80 pr. kg",
+     "butikk": "REMA 1000",
+     "farge": "#ffffff",
+     "pris": 44.9,
+     "forpris": 61.4,
+     "rabatt_prosent": 27,
+     "enhetspris": 89.8,
+     "enhet": "kg",
+     "fra": "2026-11-29T23:00:00+00:00",
+     "til": "2026-12-06T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FIZqhIpLl%2Fp-replacement--24HMjl0-6.webp&w=300&x1r=0.55&x2r=0.95&y1r=0.215&y2r=0.39&s=2c4535d6861f92328f666b2902387fae",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FIZqhIpLl%2Fp-replacement--24HMjl0-6.webp&w=1000&x1r=0.55&x2r=0.95&y1r=0.215&y2r=0.39&s=559d40f30bb2c1b83ceb41c8c794efc7",
+     "url": "https://etilbudsavis.no/REMA-1000?publication=IZqhIpLl&offer=--Rkm1PuS2yfaGM3QHsV7"
+    },
     {
      "id": "f3Jf1fzREdaBn1EJA2OPH",
      "navn": "Tine meierismør",
@@ -131,7 +228,7 @@
      "url": "https://etilbudsavis.no/Extra?publication=s6oQX8Lk&offer=f3Jf1fzREdaBn1EJA2OPH"
     },
     {
-     "id": "_duV4ZZya1hCjtWdFTKTY",
+     "id": "IQOf-6ugN5HvJ7dGhWa6g",
      "navn": "Meierismør",
      "beskrivelse": "Tine, 500 g, 89,80 pr. kg",
      "butikk": "REMA 1000",
@@ -141,26 +238,11 @@
      "rabatt_prosent": 27,
      "enhetspris": 89.8,
      "enhet": "kg",
-     "fra": "2026-11-29T23:00:00+00:00",
-     "til": "2026-12-06T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FIZqhIpLl%2Fp-replacement--24HMjl0-22.webp&w=300&x1r=0.21&x2r=0.51&y1r=0.14&y2r=0.39&s=c7330ea839a0554d4c4c1a989fbf448f",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FIZqhIpLl%2Fp-replacement--24HMjl0-22.webp&w=1000&x1r=0.21&x2r=0.51&y1r=0.14&y2r=0.39&s=f79f8ff199b5cbc2f02913443d06f541",
-     "url": "https://etilbudsavis.no/REMA-1000?publication=IZqhIpLl&offer=_duV4ZZya1hCjtWdFTKTY"
-    },
-    {
-     "id": "bQ2NAww2bvW-3HLDCmJQm",
-     "navn": "Fersk ertestuing",
-     "beskrivelse": "Består utelukkende av naturlige råvarer og inneholder kokte grønne erter, smør og en liten klype havsalt.\n400G, GRØNN&FRISK (62,25/KG)",
-     "butikk": "MENY",
-     "farge": "#dd233d",
-     "pris": 24.9,
-     "enhetspris": 62.25,
-     "enhet": "kg",
-     "fra": "2026-11-29T23:00:00+00:00",
-     "til": "2026-12-05T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FpLvsDVjo%2Fp-3.webp&w=300&x1r=0.655&x2r=0.965&y1r=0.488&y2r=0.705&s=a4e238a51da4aebcb15e7b5b98fb9038",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FpLvsDVjo%2Fp-3.webp&w=1000&x1r=0.655&x2r=0.965&y1r=0.488&y2r=0.705&s=b578e976df826fb614152f4b3408d047",
-     "url": "https://etilbudsavis.no/MENY?publication=pLvsDVjo&offer=bQ2NAww2bvW-3HLDCmJQm"
+     "fra": "2026-12-06T23:00:00+00:00",
+     "til": "2026-12-12T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-4.webp&w=300&x1r=0.15&x2r=0.64&y1r=0.48&y2r=0.66&s=3347488fc2be344206951470a930a80d",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-4.webp&w=1000&x1r=0.15&x2r=0.64&y1r=0.48&y2r=0.66&s=7bc3ac340fa8251c880e9abe7d126811",
+     "url": "https://etilbudsavis.no/REMA-1000?publication=-ISC4rOd&offer=IQOf-6ugN5HvJ7dGhWa6g"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-08T15:29:55.083381+00:00",
+ "generert": "2026-12-09T17:55:04.796250+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -57,8 +57,8 @@
      "enhet": "kg",
      "fra": "2026-12-06T23:00:00+00:00",
      "til": "2026-12-13T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-replacement-o-MrfbXd-12.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=2f8563460a03fdc2d6fee41547f5df6a",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-replacement-o-MrfbXd-12.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=6b370ab23a0f97bd0bca438826df732b",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-replacement-YgHm8G4--12.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=cce1a10780ffd9ed9ca7d7dcae89c639",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-replacement-YgHm8G4--12.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=5680e7cc9ae43bf60544fcfcebf35aaa",
      "url": "https://etilbudsavis.no/KIWI?publication=2xKBw9lD&offer=JMO-fNHU9T0NZu9MjGqdY"
     },
     {
@@ -111,21 +111,6 @@
      "url": "https://etilbudsavis.no/MENY?publication=nEX1-V7l&offer=OV7A-rJx_OESNWE4TNaMy"
     },
     {
-     "id": "1AGSeqqaOxyoHln0m0n8d",
-     "navn": "Sunniva eplejuice original",
-     "beskrivelse": "1 l. Pr stk\nFørpris fra 39,90",
-     "butikk": "Coop Prix",
-     "farge": "#f5be45",
-     "pris": 34.9,
-     "enhetspris": 34.9,
-     "enhet": "l",
-     "fra": "2026-12-06T23:00:00+00:00",
-     "til": "2026-12-13T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=300&x1r=0.05&x2r=0.38&y1r=0.69&y2r=0.98&s=80d2f9530f0c5cdebb38b6208ca9ae88",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=1000&x1r=0.05&x2r=0.38&y1r=0.69&y2r=0.98&s=2619e805d49035b3caa29904933efa86",
-     "url": "https://etilbudsavis.no/Coop-Prix?publication=FNSX_mhW&offer=1AGSeqqaOxyoHln0m0n8d"
-    },
-    {
      "id": "Qcvbyu48IuM7gxfyaNDqa",
      "navn": "Sunniva eplejuice original",
      "beskrivelse": "1 l. Pr stk\nFørpris 28,90",
@@ -141,6 +126,21 @@
      "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=300&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.7&s=39a967ae6a6fd9cd605384e30f71bda2",
      "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=1000&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.7&s=475bcffb3a6fa65a5095d7edc3a759ca",
      "url": "https://etilbudsavis.no/Coop-Prix?publication=FNSX_mhW&offer=Qcvbyu48IuM7gxfyaNDqa"
+    },
+    {
+     "id": "1AGSeqqaOxyoHln0m0n8d",
+     "navn": "Sunniva eplejuice original",
+     "beskrivelse": "1 l. Pr stk\nFørpris fra 39,90",
+     "butikk": "Coop Prix",
+     "farge": "#f5be45",
+     "pris": 34.9,
+     "enhetspris": 34.9,
+     "enhet": "l",
+     "fra": "2026-12-06T23:00:00+00:00",
+     "til": "2026-12-13T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=300&x1r=0.05&x2r=0.38&y1r=0.69&y2r=0.98&s=80d2f9530f0c5cdebb38b6208ca9ae88",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=1000&x1r=0.05&x2r=0.38&y1r=0.69&y2r=0.98&s=2619e805d49035b3caa29904933efa86",
+     "url": "https://etilbudsavis.no/Coop-Prix?publication=FNSX_mhW&offer=1AGSeqqaOxyoHln0m0n8d"
     }
    ]
   },

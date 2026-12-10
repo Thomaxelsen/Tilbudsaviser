@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-09T17:55:04.796250+00:00",
+ "generert": "2026-12-10T19:40:55.314644+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -34,8 +34,8 @@
      "enhet": "kg",
      "fra": "2026-12-06T23:00:00+00:00",
      "til": "2026-12-13T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fexo0mppb%2Fp-replacement-zjlv596s-7.webp&w=300&x1r=0.458&x2r=0.598&y1r=0.458&y2r=0.608&s=e398e18ad6f25143bc5905718d23478b",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fexo0mppb%2Fp-replacement-zjlv596s-7.webp&w=1000&x1r=0.458&x2r=0.598&y1r=0.458&y2r=0.608&s=0305e7da350314729aaf078428a8fb46",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fexo0mppb%2Fp-replacement-2setR-fn-7.webp&w=300&x1r=0.458&x2r=0.598&y1r=0.458&y2r=0.608&s=64cd6b0149dbe98fce597877a1ebbc16",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fexo0mppb%2Fp-replacement-2setR-fn-7.webp&w=1000&x1r=0.458&x2r=0.598&y1r=0.458&y2r=0.608&s=9017355fd2a5a8542dd30de24d8524f3",
      "url": "https://etilbudsavis.no/Bunnpris?publication=exo0mppb&offer=PLPrNmq9o1dsBebjlKzXh"
     }
    ]
@@ -57,8 +57,8 @@
      "enhet": "kg",
      "fra": "2026-12-06T23:00:00+00:00",
      "til": "2026-12-13T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-replacement-YgHm8G4--12.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=cce1a10780ffd9ed9ca7d7dcae89c639",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-replacement-YgHm8G4--12.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=5680e7cc9ae43bf60544fcfcebf35aaa",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-replacement-5TeW80ld-12.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=99618f32cb308d4598193f6ae9fd1904",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-replacement-5TeW80ld-12.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=453ef3d9352df7ee648c1b6f2ce43bf2",
      "url": "https://etilbudsavis.no/KIWI?publication=2xKBw9lD&offer=JMO-fNHU9T0NZu9MjGqdY"
     },
     {
@@ -149,6 +149,23 @@
    "feil": false,
    "tilbud": [
     {
+     "id": "IxQjhlTi-gnfKVGrEKT7_",
+     "navn": "Meierismør",
+     "beskrivelse": "Tine, 500 g, 89,80 pr. kg",
+     "butikk": "REMA 1000",
+     "farge": "#ffffff",
+     "pris": 44.9,
+     "forpris": 61.4,
+     "rabatt_prosent": 27,
+     "enhetspris": 89.8,
+     "enhet": "kg",
+     "fra": "2026-12-09T23:00:00+00:00",
+     "til": "2026-12-13T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-4.webp&w=300&x1r=0.155&x2r=0.638&y1r=0.485&y2r=0.658&s=a41ec77eafb1ed47440ee29b85b0f42d",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-4.webp&w=1000&x1r=0.155&x2r=0.638&y1r=0.485&y2r=0.658&s=396ff63d9583e9b669bd83d70ef0b9de",
+     "url": "https://etilbudsavis.no/REMA-1000?publication=Rw0y4Dkl&offer=IxQjhlTi-gnfKVGrEKT7_"
+    },
+    {
      "id": "gsNj5u_8Pos5v4AKnA9xx",
      "navn": "Tine meierismør",
      "beskrivelse": "Normalsaltet. 500 g. Pr pk Pr kg 89,80",
@@ -162,23 +179,6 @@
      "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKNhPJQp3%2Fp-replacement-ZQOdEHwf-17.webp&w=300&x1r=0.536&x2r=0.902&y1r=0.404&y2r=0.652&s=bd874c43fdda8544c65a0632abef1f07",
      "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKNhPJQp3%2Fp-replacement-ZQOdEHwf-17.webp&w=1000&x1r=0.536&x2r=0.902&y1r=0.404&y2r=0.652&s=01053a4eb3b6579ea8c861db5203ca05",
      "url": "https://etilbudsavis.no/Extra?publication=KNhPJQp3&offer=gsNj5u_8Pos5v4AKnA9xx"
-    },
-    {
-     "id": "IQOf-6ugN5HvJ7dGhWa6g",
-     "navn": "Meierismør",
-     "beskrivelse": "Tine, 500 g, 89,80 pr. kg",
-     "butikk": "REMA 1000",
-     "farge": "#ffffff",
-     "pris": 44.9,
-     "forpris": 61.4,
-     "rabatt_prosent": 27,
-     "enhetspris": 89.8,
-     "enhet": "kg",
-     "fra": "2026-12-06T23:00:00+00:00",
-     "til": "2026-12-12T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-replacement-iW2hex3e-4.webp&w=300&x1r=0.15&x2r=0.64&y1r=0.48&y2r=0.66&s=b75e7eadd077e1ddf01113a71e2540aa",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-replacement-iW2hex3e-4.webp&w=1000&x1r=0.15&x2r=0.64&y1r=0.48&y2r=0.66&s=37f437ae3eb74e9e2cad285955e821d5",
-     "url": "https://etilbudsavis.no/REMA-1000?publication=-ISC4rOd&offer=IQOf-6ugN5HvJ7dGhWa6g"
     }
    ]
   }

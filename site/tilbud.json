@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-10T19:40:55.314644+00:00",
+ "generert": "2026-12-11T20:52:08.251889+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -57,8 +57,8 @@
      "enhet": "kg",
      "fra": "2026-12-06T23:00:00+00:00",
      "til": "2026-12-13T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-replacement-5TeW80ld-12.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=99618f32cb308d4598193f6ae9fd1904",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-replacement-5TeW80ld-12.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=453ef3d9352df7ee648c1b6f2ce43bf2",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-replacement-9AiODOYG-12.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=3b1e4aa1cce39745af15800cedf32906",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2xKBw9lD%2Fp-replacement-9AiODOYG-12.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.25&y2r=0.6&s=8777c8d7184e0c1fe2eaeef0b4f8a0e6",
      "url": "https://etilbudsavis.no/KIWI?publication=2xKBw9lD&offer=JMO-fNHU9T0NZu9MjGqdY"
     },
     {
@@ -123,8 +123,8 @@
      "enhet": "l",
      "fra": "2026-12-06T23:00:00+00:00",
      "til": "2026-12-13T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=300&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.7&s=39a967ae6a6fd9cd605384e30f71bda2",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=1000&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.7&s=475bcffb3a6fa65a5095d7edc3a759ca",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-replacement-OSVz51Qo-7.webp&w=300&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.7&s=99765c91cc9d48be05699356af84f626",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-replacement-OSVz51Qo-7.webp&w=1000&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.7&s=15801afbbdb0308ee4cdbca7e2c5b8f8",
      "url": "https://etilbudsavis.no/Coop-Prix?publication=FNSX_mhW&offer=Qcvbyu48IuM7gxfyaNDqa"
     },
     {
@@ -138,8 +138,8 @@
      "enhet": "l",
      "fra": "2026-12-06T23:00:00+00:00",
      "til": "2026-12-13T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=300&x1r=0.05&x2r=0.38&y1r=0.69&y2r=0.98&s=80d2f9530f0c5cdebb38b6208ca9ae88",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-7.webp&w=1000&x1r=0.05&x2r=0.38&y1r=0.69&y2r=0.98&s=2619e805d49035b3caa29904933efa86",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-replacement-OSVz51Qo-7.webp&w=300&x1r=0.05&x2r=0.38&y1r=0.69&y2r=0.98&s=196efc0bc2ab1f8d10479d70920b6f44",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFNSX_mhW%2Fp-replacement-OSVz51Qo-7.webp&w=1000&x1r=0.05&x2r=0.38&y1r=0.69&y2r=0.98&s=943a002e6947673d8a1f5f92163b8f07",
      "url": "https://etilbudsavis.no/Coop-Prix?publication=FNSX_mhW&offer=1AGSeqqaOxyoHln0m0n8d"
     }
    ]
@@ -148,6 +148,21 @@
    "navn": "Smør",
    "feil": false,
    "tilbud": [
+    {
+     "id": "gsNj5u_8Pos5v4AKnA9xx",
+     "navn": "Tine meierismør",
+     "beskrivelse": "Normalsaltet. 500 g. Pr pk Pr kg 89,80",
+     "butikk": "Extra",
+     "farge": "#d23732",
+     "pris": 44.9,
+     "enhetspris": 89.8,
+     "enhet": "kg",
+     "fra": "2026-12-06T23:00:00+00:00",
+     "til": "2026-12-13T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKNhPJQp3%2Fp-replacement-h3AOhOU9-17.webp&w=300&x1r=0.536&x2r=0.902&y1r=0.404&y2r=0.652&s=7d657e36469ce4b4619acbe03281615e",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKNhPJQp3%2Fp-replacement-h3AOhOU9-17.webp&w=1000&x1r=0.536&x2r=0.902&y1r=0.404&y2r=0.652&s=7f32b8bf02e3317059efe76daf6109f1",
+     "url": "https://etilbudsavis.no/Extra?publication=KNhPJQp3&offer=gsNj5u_8Pos5v4AKnA9xx"
+    },
     {
      "id": "IxQjhlTi-gnfKVGrEKT7_",
      "navn": "Meierismør",
@@ -164,21 +179,6 @@
      "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-4.webp&w=300&x1r=0.155&x2r=0.638&y1r=0.485&y2r=0.658&s=a41ec77eafb1ed47440ee29b85b0f42d",
      "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-4.webp&w=1000&x1r=0.155&x2r=0.638&y1r=0.485&y2r=0.658&s=396ff63d9583e9b669bd83d70ef0b9de",
      "url": "https://etilbudsavis.no/REMA-1000?publication=Rw0y4Dkl&offer=IxQjhlTi-gnfKVGrEKT7_"
-    },
-    {
-     "id": "gsNj5u_8Pos5v4AKnA9xx",
-     "navn": "Tine meierismør",
-     "beskrivelse": "Normalsaltet. 500 g. Pr pk Pr kg 89,80",
-     "butikk": "Extra",
-     "farge": "#d23732",
-     "pris": 44.9,
-     "enhetspris": 89.8,
-     "enhet": "kg",
-     "fra": "2026-12-06T23:00:00+00:00",
-     "til": "2026-12-13T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKNhPJQp3%2Fp-replacement-ZQOdEHwf-17.webp&w=300&x1r=0.536&x2r=0.902&y1r=0.404&y2r=0.652&s=bd874c43fdda8544c65a0632abef1f07",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKNhPJQp3%2Fp-replacement-ZQOdEHwf-17.webp&w=1000&x1r=0.536&x2r=0.902&y1r=0.404&y2r=0.652&s=01053a4eb3b6579ea8c861db5203ca05",
-     "url": "https://etilbudsavis.no/Extra?publication=KNhPJQp3&offer=gsNj5u_8Pos5v4AKnA9xx"
     }
    ]
   }

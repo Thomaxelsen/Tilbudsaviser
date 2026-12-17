@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-16T15:23:24.389087+00:00",
+ "generert": "2026-12-17T18:26:14.202130+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -57,8 +57,8 @@
      "enhet": "kg",
      "fra": "2026-12-13T23:00:00+00:00",
      "til": "2026-12-20T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FmkGLVksu%2Fp-replacement-aQt609rt-13.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.3&y2r=0.6&s=a6e5f93bef9c9b4981818d1b7499c6f8",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FmkGLVksu%2Fp-replacement-aQt609rt-13.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.3&y2r=0.6&s=b0f4d62d3eb3bb563dba52012c0acf26",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FmkGLVksu%2Fp-replacement-HezhCGJs-12.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.3&y2r=0.6&s=cb2089f97603d15e6ae1f3226dc78349",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FmkGLVksu%2Fp-replacement-HezhCGJs-12.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.3&y2r=0.6&s=26e86e14c5ee4a734bb930f05fbf7026",
      "url": "https://etilbudsavis.no/KIWI?publication=mkGLVksu&offer=Mz8AXReElHixA0zAbAGBM"
     }
    ]

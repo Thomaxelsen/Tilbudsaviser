@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-17T18:26:14.202130+00:00",
+ "generert": "2026-12-18T10:32:29.578772+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -110,8 +110,8 @@
      "enhet": "l",
      "fra": "2026-12-13T23:00:00+00:00",
      "til": "2026-12-20T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-F8iYniWP-7.webp&w=300&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.71&s=0795fe1f8d92e1042f429f4c5b57512f",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-F8iYniWP-7.webp&w=1000&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.71&s=45302c99be88785a1d7b583d6c6ab5b0",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-TrYC8yPs-7.webp&w=300&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.71&s=c7e3fed6a19cc87e5df560053c2cd9b9",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-TrYC8yPs-7.webp&w=1000&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.71&s=4b3d0f30f8155812fbd769457a4b2deb",
      "url": "https://etilbudsavis.no/Coop-Prix?publication=tK7TKJHu&offer=3U4s5GRJa1qdmTKDcYyQD"
     },
     {
@@ -153,8 +153,8 @@
      "enhet": "l",
      "fra": "2026-12-13T23:00:00+00:00",
      "til": "2026-12-20T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-F8iYniWP-7.webp&w=300&x1r=0.05&x2r=0.38&y1r=0.68&y2r=0.98&s=da58e22a724b730722fed2b579f8bfa2",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-F8iYniWP-7.webp&w=1000&x1r=0.05&x2r=0.38&y1r=0.68&y2r=0.98&s=434e9c4103125912276aa3c1e6c48daa",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-TrYC8yPs-7.webp&w=300&x1r=0.05&x2r=0.38&y1r=0.68&y2r=0.98&s=ce675142a38fbd1473cdfe65e1cff30d",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-TrYC8yPs-7.webp&w=1000&x1r=0.05&x2r=0.38&y1r=0.68&y2r=0.98&s=b4d3ddf510f04e1333927896da3dca10",
      "url": "https://etilbudsavis.no/Coop-Prix?publication=tK7TKJHu&offer=Ll3X8jDTtwqC3U2q5Cp9f"
     }
    ]

@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-18T10:32:29.578772+00:00",
+ "generert": "2026-12-19T17:37:36.649322+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -115,6 +115,19 @@
      "url": "https://etilbudsavis.no/Coop-Prix?publication=tK7TKJHu&offer=3U4s5GRJa1qdmTKDcYyQD"
     },
     {
+     "id": "iLHCwb3dZ85DwRoYhVFnG",
+     "navn": "Askim/rørosbakeren",
+     "beskrivelse": "Sprudlende eplemost, ripsgelé jordbærsyltetøy og kjeks. Perfekt gave til den matglade!\n4PK, EPLEMOST/RIPSGELÉ/ JORDBÆRSYLTETØY/KNEKKS KJEKS",
+     "butikk": "MENY",
+     "farge": "#dd233d",
+     "pris": 299,
+     "fra": "2026-12-12T23:00:00+00:00",
+     "til": "2026-12-19T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FMTZ7NTWP%2Fp-6.webp&w=300&x1r=0.345&x2r=0.655&y1r=0.525&y2r=0.755&s=dd19cd499e7ee53f9077e4eac2acb7e5",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FMTZ7NTWP%2Fp-6.webp&w=1000&x1r=0.345&x2r=0.655&y1r=0.525&y2r=0.755&s=abbf40f353b8c5ffe696a7d47f49add4",
+     "url": "https://etilbudsavis.no/MENY?publication=MTZ7NTWP&offer=iLHCwb3dZ85DwRoYhVFnG"
+    },
+    {
      "id": "KmSsrqXKGKriX7DJ4VcYT",
      "navn": "Eplejuice",
      "beskrivelse": "1 l Cevita + pant\n29/L",
@@ -128,19 +141,6 @@
      "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FqCseLPmi%2Fp-replacement-50mWznt0-7.webp&w=300&x1r=0.199&x2r=0.294&y1r=0.455&y2r=0.614&s=9560e9ebddd74c80a9ca98118a7f69da",
      "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FqCseLPmi%2Fp-replacement-50mWznt0-7.webp&w=1000&x1r=0.199&x2r=0.294&y1r=0.455&y2r=0.614&s=911c60e2286b54495bf94e4dc318b569",
      "url": "https://etilbudsavis.no/Bunnpris?publication=qCseLPmi&offer=KmSsrqXKGKriX7DJ4VcYT"
-    },
-    {
-     "id": "iLHCwb3dZ85DwRoYhVFnG",
-     "navn": "Askim/rørosbakeren",
-     "beskrivelse": "Sprudlende eplemost, ripsgelé jordbærsyltetøy og kjeks. Perfekt gave til den matglade!\n4PK, EPLEMOST/RIPSGELÉ/ JORDBÆRSYLTETØY/KNEKKS KJEKS",
-     "butikk": "MENY",
-     "farge": "#dd233d",
-     "pris": 299,
-     "fra": "2026-12-12T23:00:00+00:00",
-     "til": "2026-12-19T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FMTZ7NTWP%2Fp-6.webp&w=300&x1r=0.345&x2r=0.655&y1r=0.525&y2r=0.755&s=dd19cd499e7ee53f9077e4eac2acb7e5",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FMTZ7NTWP%2Fp-6.webp&w=1000&x1r=0.345&x2r=0.655&y1r=0.525&y2r=0.755&s=abbf40f353b8c5ffe696a7d47f49add4",
-     "url": "https://etilbudsavis.no/MENY?publication=MTZ7NTWP&offer=iLHCwb3dZ85DwRoYhVFnG"
     },
     {
      "id": "Ll3X8jDTtwqC3U2q5Cp9f",

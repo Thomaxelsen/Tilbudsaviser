@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-20T10:08:06.007352+00:00",
+ "generert": "2026-12-20T17:45:14.725041+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -115,6 +115,21 @@
    "feil": false,
    "tilbud": [
     {
+     "id": "afd3fB3cyHNZt2-wkMf8m",
+     "navn": "Eplejuice",
+     "beskrivelse": "1 l Cevita + pant\n29/L",
+     "butikk": "Bunnpris",
+     "farge": "#fff200",
+     "pris": 29,
+     "enhetspris": 29,
+     "enhet": "l",
+     "fra": "2026-12-20T23:00:00+00:00",
+     "til": "2026-12-27T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-9.webp&w=300&x1r=0.201&x2r=0.291&y1r=0.465&y2r=0.612&s=cfd0489b53a8aa18db0442b4e48b41a1",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-9.webp&w=1000&x1r=0.201&x2r=0.291&y1r=0.465&y2r=0.612&s=0bd5817937352e2ebcd06ebfb6f50317",
+     "url": "https://etilbudsavis.no/Bunnpris?publication=cJtTWEfq&offer=afd3fB3cyHNZt2-wkMf8m"
+    },
+    {
      "id": "3U4s5GRJa1qdmTKDcYyQD",
      "navn": "Sunniva eplejuice original",
      "beskrivelse": "1 l. Pr stk Førpris 28,90",
@@ -175,21 +190,6 @@
      "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-TrYC8yPs-7.webp&w=300&x1r=0.05&x2r=0.38&y1r=0.68&y2r=0.98&s=ce675142a38fbd1473cdfe65e1cff30d",
      "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-TrYC8yPs-7.webp&w=1000&x1r=0.05&x2r=0.38&y1r=0.68&y2r=0.98&s=b4d3ddf510f04e1333927896da3dca10",
      "url": "https://etilbudsavis.no/Coop-Prix?publication=tK7TKJHu&offer=Ll3X8jDTtwqC3U2q5Cp9f"
-    },
-    {
-     "id": "afd3fB3cyHNZt2-wkMf8m",
-     "navn": "Eplejuice",
-     "beskrivelse": "1 l Cevita + pant\n29/L",
-     "butikk": "Bunnpris",
-     "farge": "#fff200",
-     "pris": 29,
-     "enhetspris": 29,
-     "enhet": "l",
-     "fra": "2026-12-20T23:00:00+00:00",
-     "til": "2026-12-27T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-9.webp&w=300&x1r=0.201&x2r=0.291&y1r=0.465&y2r=0.612&s=cfd0489b53a8aa18db0442b4e48b41a1",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-9.webp&w=1000&x1r=0.201&x2r=0.291&y1r=0.465&y2r=0.612&s=0bd5817937352e2ebcd06ebfb6f50317",
-     "url": "https://etilbudsavis.no/Bunnpris?publication=cJtTWEfq&offer=afd3fB3cyHNZt2-wkMf8m"
     },
     {
      "id": "pw3JLnSJIr4cArENauCjD",

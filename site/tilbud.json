@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-20T17:45:14.725041+00:00",
+ "generert": "2026-12-21T11:48:32.687441+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -24,21 +24,6 @@
    "feil": false,
    "tilbud": [
     {
-     "id": "v3GXY22maTKlS07SFoDEC",
-     "navn": "Sjokonøtt",
-     "beskrivelse": "350 g Freia pr. stk\n111,43/KG",
-     "butikk": "Bunnpris",
-     "farge": "#fff200",
-     "pris": 39,
-     "enhetspris": 111.43,
-     "enhet": "kg",
-     "fra": "2026-12-13T23:00:00+00:00",
-     "til": "2026-12-20T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FqCseLPmi%2Fp-replacement-50mWznt0-7.webp&w=300&x1r=0.414&x2r=0.551&y1r=0.455&y2r=0.614&s=3c0b9e1a1e4bd562e91ba47315cf20a0",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FqCseLPmi%2Fp-replacement-50mWznt0-7.webp&w=1000&x1r=0.414&x2r=0.551&y1r=0.455&y2r=0.614&s=64574ae0410a41cbdad831cb2937008a",
-     "url": "https://etilbudsavis.no/Bunnpris?publication=qCseLPmi&offer=v3GXY22maTKlS07SFoDEC"
-    },
-    {
      "id": "-ErLfx-PqvRqImODSzBb_",
      "navn": "Sjokonøtt",
      "beskrivelse": "350 g Freia pr. stk\n111,43/KG",
@@ -60,23 +45,6 @@
    "feil": false,
    "tilbud": [
     {
-     "id": "Mz8AXReElHixA0zAbAGBM",
-     "navn": "Peppes pizza",
-     "beskrivelse": "570 g, Triple meat, fryst, pr. kg 70,00",
-     "butikk": "KIWI",
-     "farge": "#50b848",
-     "pris": 39.9,
-     "forpris": 67.9,
-     "rabatt_prosent": 41,
-     "enhetspris": 70.0,
-     "enhet": "kg",
-     "fra": "2026-12-13T23:00:00+00:00",
-     "til": "2026-12-20T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FmkGLVksu%2Fp-replacement-HezhCGJs-12.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.3&y2r=0.6&s=cb2089f97603d15e6ae1f3226dc78349",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FmkGLVksu%2Fp-replacement-HezhCGJs-12.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.3&y2r=0.6&s=26e86e14c5ee4a734bb930f05fbf7026",
-     "url": "https://etilbudsavis.no/KIWI?publication=mkGLVksu&offer=Mz8AXReElHixA0zAbAGBM"
-    },
-    {
      "id": "uv3HgLBc6KZIeTMUu8N5I",
      "navn": "Peppes pizza",
      "beskrivelse": "570 g, Triple meat, fryst, pr. kg 70,00",
@@ -89,8 +57,8 @@
      "enhet": "kg",
      "fra": "2026-12-20T23:00:00+00:00",
      "til": "2026-12-27T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FhwLFXbif%2Fp-12.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.31&y2r=0.6&s=ae2242261b76a45bc893a8d962652eb6",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FhwLFXbif%2Fp-12.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.31&y2r=0.6&s=7edeab7340df2f4e8c80117183c65e62",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FhwLFXbif%2Fp-replacement-1kfoIRrV-12.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.31&y2r=0.6&s=7a52d578e4a3673e2b5da9463817dbe2",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FhwLFXbif%2Fp-replacement-1kfoIRrV-12.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.31&y2r=0.6&s=cba099d20fe2fd7418b79b30c4aa0dec",
      "url": "https://etilbudsavis.no/KIWI?publication=hwLFXbif&offer=uv3HgLBc6KZIeTMUu8N5I"
     }
    ]
@@ -115,53 +83,6 @@
    "feil": false,
    "tilbud": [
     {
-     "id": "afd3fB3cyHNZt2-wkMf8m",
-     "navn": "Eplejuice",
-     "beskrivelse": "1 l Cevita + pant\n29/L",
-     "butikk": "Bunnpris",
-     "farge": "#fff200",
-     "pris": 29,
-     "enhetspris": 29,
-     "enhet": "l",
-     "fra": "2026-12-20T23:00:00+00:00",
-     "til": "2026-12-27T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-9.webp&w=300&x1r=0.201&x2r=0.291&y1r=0.465&y2r=0.612&s=cfd0489b53a8aa18db0442b4e48b41a1",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-9.webp&w=1000&x1r=0.201&x2r=0.291&y1r=0.465&y2r=0.612&s=0bd5817937352e2ebcd06ebfb6f50317",
-     "url": "https://etilbudsavis.no/Bunnpris?publication=cJtTWEfq&offer=afd3fB3cyHNZt2-wkMf8m"
-    },
-    {
-     "id": "3U4s5GRJa1qdmTKDcYyQD",
-     "navn": "Sunniva eplejuice original",
-     "beskrivelse": "1 l. Pr stk Førpris 28,90",
-     "butikk": "Coop Prix",
-     "farge": "#f5be45",
-     "pris": 24.9,
-     "forpris": 28.9,
-     "rabatt_prosent": 14,
-     "enhetspris": 24.9,
-     "enhet": "l",
-     "fra": "2026-12-13T23:00:00+00:00",
-     "til": "2026-12-20T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-TrYC8yPs-7.webp&w=300&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.71&s=c7e3fed6a19cc87e5df560053c2cd9b9",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-TrYC8yPs-7.webp&w=1000&x1r=0.64&x2r=0.97&y1r=0.42&y2r=0.71&s=4b3d0f30f8155812fbd769457a4b2deb",
-     "url": "https://etilbudsavis.no/Coop-Prix?publication=tK7TKJHu&offer=3U4s5GRJa1qdmTKDcYyQD"
-    },
-    {
-     "id": "KmSsrqXKGKriX7DJ4VcYT",
-     "navn": "Eplejuice",
-     "beskrivelse": "1 l Cevita + pant\n29/L",
-     "butikk": "Bunnpris",
-     "farge": "#fff200",
-     "pris": 29,
-     "enhetspris": 29,
-     "enhet": "l",
-     "fra": "2026-12-13T23:00:00+00:00",
-     "til": "2026-12-20T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FqCseLPmi%2Fp-replacement-50mWznt0-7.webp&w=300&x1r=0.199&x2r=0.294&y1r=0.455&y2r=0.614&s=9560e9ebddd74c80a9ca98118a7f69da",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FqCseLPmi%2Fp-replacement-50mWznt0-7.webp&w=1000&x1r=0.199&x2r=0.294&y1r=0.455&y2r=0.614&s=911c60e2286b54495bf94e4dc318b569",
-     "url": "https://etilbudsavis.no/Bunnpris?publication=qCseLPmi&offer=KmSsrqXKGKriX7DJ4VcYT"
-    },
-    {
      "id": "_Ep_ZO0XmydL5Vf34XWtc",
      "navn": "Eplemost",
      "beskrivelse": "3l, Epleblomsten (43,00/l)",
@@ -177,19 +98,19 @@
      "url": "https://etilbudsavis.no/MENY?publication=MfbEBLKg&offer=_Ep_ZO0XmydL5Vf34XWtc"
     },
     {
-     "id": "Ll3X8jDTtwqC3U2q5Cp9f",
-     "navn": "Sunniva eplejuice original",
-     "beskrivelse": "1 l. Pr stk Førpris fra 39,90",
-     "butikk": "Coop Prix",
-     "farge": "#f5be45",
-     "pris": 34.9,
-     "enhetspris": 34.9,
+     "id": "afd3fB3cyHNZt2-wkMf8m",
+     "navn": "Eplejuice",
+     "beskrivelse": "1 l Cevita + pant\n29/L",
+     "butikk": "Bunnpris",
+     "farge": "#fff200",
+     "pris": 29,
+     "enhetspris": 29,
      "enhet": "l",
-     "fra": "2026-12-13T23:00:00+00:00",
-     "til": "2026-12-20T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-TrYC8yPs-7.webp&w=300&x1r=0.05&x2r=0.38&y1r=0.68&y2r=0.98&s=ce675142a38fbd1473cdfe65e1cff30d",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtK7TKJHu%2Fp-replacement-TrYC8yPs-7.webp&w=1000&x1r=0.05&x2r=0.38&y1r=0.68&y2r=0.98&s=b4d3ddf510f04e1333927896da3dca10",
-     "url": "https://etilbudsavis.no/Coop-Prix?publication=tK7TKJHu&offer=Ll3X8jDTtwqC3U2q5Cp9f"
+     "fra": "2026-12-20T23:00:00+00:00",
+     "til": "2026-12-27T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-9.webp&w=300&x1r=0.201&x2r=0.291&y1r=0.465&y2r=0.612&s=cfd0489b53a8aa18db0442b4e48b41a1",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-9.webp&w=1000&x1r=0.201&x2r=0.291&y1r=0.465&y2r=0.612&s=0bd5817937352e2ebcd06ebfb6f50317",
+     "url": "https://etilbudsavis.no/Bunnpris?publication=cJtTWEfq&offer=afd3fB3cyHNZt2-wkMf8m"
     },
     {
      "id": "pw3JLnSJIr4cArENauCjD",
@@ -211,21 +132,6 @@
    "feil": false,
    "tilbud": [
     {
-     "id": "qPdQ43KZ-eZkb00_sDY2X",
-     "navn": "Tine meierismør",
-     "beskrivelse": "Normalsaltet. 500 g. Pr pk Pr kg 89,80",
-     "butikk": "Extra",
-     "farge": "#d23732",
-     "pris": 44.9,
-     "enhetspris": 89.8,
-     "enhet": "kg",
-     "fra": "2026-12-13T23:00:00+00:00",
-     "til": "2026-12-20T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F67QQcTuy%2Fp-replacement-z6oKjxhT-18.webp&w=300&x1r=0.53&x2r=0.9&y1r=0.4&y2r=0.65&s=71a03778aa44143d1a5ea898b341f926",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F67QQcTuy%2Fp-replacement-z6oKjxhT-18.webp&w=1000&x1r=0.53&x2r=0.9&y1r=0.4&y2r=0.65&s=ced8283ed8577338db21ebe82de851c4",
-     "url": "https://etilbudsavis.no/Extra?publication=67QQcTuy&offer=qPdQ43KZ-eZkb00_sDY2X"
-    },
-    {
      "id": "Q7rxld9qmtcQt3hOITYFE",
      "navn": "Meierismør",
      "beskrivelse": "Tine, 500 g, 89,80 pr. kg",
@@ -245,16 +151,16 @@
     {
      "id": "Z1MQqHPXhUYYZof9IKy0X",
      "navn": "Tine meierismør",
-     "beskrivelse": "Normalsaltet. 500 g. Pr pk Pr kg 89,80",
+     "beskrivelse": "Normalsaltet. 500 g. Pr pk Pr kg 85,80",
      "butikk": "Extra",
      "farge": "#d23732",
-     "pris": 44.9,
-     "enhetspris": 89.8,
+     "pris": 42.9,
+     "enhetspris": 85.8,
      "enhet": "kg",
      "fra": "2026-12-20T23:00:00+00:00",
      "til": "2026-12-27T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FJcABjILt%2Fp-replacement-vaSPrdCi-18.webp&w=300&x1r=0.536&x2r=0.898&y1r=0.404&y2r=0.651&s=3a6ac1d9683401b26e0edca5a6ab4d00",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FJcABjILt%2Fp-replacement-vaSPrdCi-18.webp&w=1000&x1r=0.536&x2r=0.898&y1r=0.404&y2r=0.651&s=45ad60bd2ce86630d170721532029d73",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FJcABjILt%2Fp-replacement-D4pgdbKO-19.webp&w=300&x1r=0.53&x2r=0.9&y1r=0.4&y2r=0.65&s=520ccc427b81c9ad03228e8b635411b4",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FJcABjILt%2Fp-replacement-D4pgdbKO-19.webp&w=1000&x1r=0.53&x2r=0.9&y1r=0.4&y2r=0.65&s=44de96826a654c21724b67f1e25b7649",
      "url": "https://etilbudsavis.no/Extra?publication=JcABjILt&offer=Z1MQqHPXhUYYZof9IKy0X"
     }
    ]

@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-21T21:40:07.305706+00:00",
+ "generert": "2026-12-22T19:54:47.606499+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -131,21 +131,6 @@
    "navn": "Smør",
    "feil": false,
    "tilbud": [
-    {
-     "id": "Z1MQqHPXhUYYZof9IKy0X",
-     "navn": "Tine meierismør",
-     "beskrivelse": "Normalsaltet. 500 g. Pr pk Pr kg 85,80",
-     "butikk": "Extra",
-     "farge": "#d23732",
-     "pris": 42.9,
-     "enhetspris": 85.8,
-     "enhet": "kg",
-     "fra": "2026-12-20T23:00:00+00:00",
-     "til": "2026-12-27T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FJcABjILt%2Fp-replacement-D4pgdbKO-19.webp&w=300&x1r=0.53&x2r=0.9&y1r=0.4&y2r=0.65&s=520ccc427b81c9ad03228e8b635411b4",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FJcABjILt%2Fp-replacement-D4pgdbKO-19.webp&w=1000&x1r=0.53&x2r=0.9&y1r=0.4&y2r=0.65&s=44de96826a654c21724b67f1e25b7649",
-     "url": "https://etilbudsavis.no/Extra?publication=JcABjILt&offer=Z1MQqHPXhUYYZof9IKy0X"
-    },
     {
      "id": "Q7rxld9qmtcQt3hOITYFE",
      "navn": "Meierismør",

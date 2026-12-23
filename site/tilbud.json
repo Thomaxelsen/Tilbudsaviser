@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-22T19:54:47.606499+00:00",
+ "generert": "2026-12-23T11:28:31.259187+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -121,8 +121,8 @@
      "enhet": "l",
      "fra": "2026-12-20T23:00:00+00:00",
      "til": "2026-12-24T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-replacement-I4clD_CF-9.webp&w=300&x1r=0.201&x2r=0.291&y1r=0.465&y2r=0.612&s=d205bbd911bf693db0e39c5c6d870b6a",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-replacement-I4clD_CF-9.webp&w=1000&x1r=0.201&x2r=0.291&y1r=0.465&y2r=0.612&s=e444b3649cf3ab1b48032c05522a234c",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-replacement-I4clD_CF-9.webp&w=300&x1r=0.201&x2r=0.291&y1r=0.457&y2r=0.612&s=5da1a948bb93b986ec7e5f493d853859",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-replacement-I4clD_CF-9.webp&w=1000&x1r=0.201&x2r=0.291&y1r=0.457&y2r=0.612&s=143b07c77bcf37c6b14d6ca0687dd881",
      "url": "https://etilbudsavis.no/Bunnpris?publication=cJtTWEfq&offer=afd3fB3cyHNZt2-wkMf8m"
     }
    ]

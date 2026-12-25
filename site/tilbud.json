@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-23T11:28:31.259187+00:00",
+ "generert": "2026-12-25T11:31:18.582631+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -24,7 +24,7 @@
    "feil": false,
    "tilbud": [
     {
-     "id": "-ErLfx-PqvRqImODSzBb_",
+     "id": "9ydXEW9u2sBKRuZTex70b",
      "navn": "Sjokonøtt",
      "beskrivelse": "350 g Freia pr. stk\n111,43/KG",
      "butikk": "Bunnpris",
@@ -32,11 +32,11 @@
      "pris": 39,
      "enhetspris": 111.43,
      "enhet": "kg",
-     "fra": "2026-12-20T23:00:00+00:00",
-     "til": "2026-12-24T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-replacement-I4clD_CF-9.webp&w=300&x1r=0.414&x2r=0.549&y1r=0.463&y2r=0.615&s=71dd4ee757ccf3fbf044e5e10af8533e",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-replacement-I4clD_CF-9.webp&w=1000&x1r=0.414&x2r=0.549&y1r=0.463&y2r=0.615&s=52d801a9ff5f886c220b56b5acd02f4e",
-     "url": "https://etilbudsavis.no/Bunnpris?publication=cJtTWEfq&offer=-ErLfx-PqvRqImODSzBb_"
+     "fra": "2026-12-24T23:00:00+00:00",
+     "til": "2026-12-27T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FjnHN98_J%2Fp-9.webp&w=300&x1r=0.413&x2r=0.548&y1r=0.463&y2r=0.614&s=3abc2e21abb65a611f65b8818ab8e792",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FjnHN98_J%2Fp-9.webp&w=1000&x1r=0.413&x2r=0.548&y1r=0.463&y2r=0.614&s=4a63b0a40134271586bcbd5d3def3777",
+     "url": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J&offer=9ydXEW9u2sBKRuZTex70b"
     }
    ]
   },
@@ -83,7 +83,35 @@
    "feil": false,
    "tilbud": [
     {
-     "id": "_Ep_ZO0XmydL5Vf34XWtc",
+     "id": "ACFKoMxiLWEQLZ2UtxZDi",
+     "navn": "Eplejuice",
+     "beskrivelse": "+ pant\n1 l Cevita + pant\n29/L",
+     "butikk": "Bunnpris",
+     "farge": "#fff200",
+     "pris": 29,
+     "enhetspris": 29,
+     "enhet": "l",
+     "fra": "2026-12-24T23:00:00+00:00",
+     "til": "2026-12-27T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FjnHN98_J%2Fp-9.webp&w=300&x1r=0.198&x2r=0.292&y1r=0.457&y2r=0.614&s=523e33bcdc718fd352d2cb1defd07b4f",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FjnHN98_J%2Fp-9.webp&w=1000&x1r=0.198&x2r=0.292&y1r=0.457&y2r=0.614&s=5df866cdf0b30330acb2848e5548b651",
+     "url": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J&offer=ACFKoMxiLWEQLZ2UtxZDi"
+    },
+    {
+     "id": "JsjuZKW8muvWqEoREZD6U",
+     "navn": "Musserende drikke",
+     "beskrivelse": "Noe friskt og sprudlende i glasset passer godt til det salte og kraftige pinnekjøttet. Prøv musserende eplemost fra Blaane, eple og kirsebær fra Askim eller Margaret og Emma sprudlende fra Balholm.\nEPLE&KIRSEBÆR, ASKIM/ MARGARET&EMMA, BALHOLM (93,20/L)\nFØRPRIS 79,90-95,00",
+     "butikk": "MENY",
+     "farge": "#dd233d",
+     "pris": 69.9,
+     "fra": "2026-12-27T23:00:00+00:00",
+     "til": "2026-12-31T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=300&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=70249e169e5afe241e93b9afdcfc4428",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=1000&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=0c1103fc5208be235f52d9ba9fbd55c1",
+     "url": "https://etilbudsavis.no/MENY?publication=N7llx6GE&offer=JsjuZKW8muvWqEoREZD6U"
+    },
+    {
+     "id": "lF6DE19xRBJH1cscot3SS",
      "navn": "Eplemost",
      "beskrivelse": "3l, Epleblomsten (43,00/l)",
      "butikk": "MENY",
@@ -91,39 +119,11 @@
      "pris": 129,
      "enhetspris": 43,
      "enhet": "l",
-     "fra": "2026-12-19T23:00:00+00:00",
-     "til": "2026-12-24T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FMfbEBLKg%2Fp-9.webp&w=300&x1r=0.495&x2r=0.735&y1r=0.325&y2r=0.525&s=995f4b29ffb4de8aee24ff97728b1f7b",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FMfbEBLKg%2Fp-9.webp&w=1000&x1r=0.495&x2r=0.735&y1r=0.325&y2r=0.525&s=d920c941cdb8fa74228e7fe4caafa5cd",
-     "url": "https://etilbudsavis.no/MENY?publication=MfbEBLKg&offer=_Ep_ZO0XmydL5Vf34XWtc"
-    },
-    {
-     "id": "pw3JLnSJIr4cArENauCjD",
-     "navn": "Askim/rørosbakeren",
-     "beskrivelse": "Sprudlende eplemost, ripsgelé jordbærsyltetøy og kjeks. Perfekt gave til den matglade!\n4PK, EPLEMOST/RIPSGELÉ/ JORDBÆRSYLTETØY/KNEKKS KJEKS",
-     "butikk": "MENY",
-     "farge": "#dd233d",
-     "pris": 299,
-     "fra": "2026-12-19T23:00:00+00:00",
-     "til": "2026-12-24T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FMfbEBLKg%2Fp-6.webp&w=300&x1r=0.345&x2r=0.655&y1r=0.525&y2r=0.755&s=b80ef0d71b426783548b783540c71c36",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FMfbEBLKg%2Fp-6.webp&w=1000&x1r=0.345&x2r=0.655&y1r=0.525&y2r=0.755&s=46e2693aed5caf5197903491ad24ee50",
-     "url": "https://etilbudsavis.no/MENY?publication=MfbEBLKg&offer=pw3JLnSJIr4cArENauCjD"
-    },
-    {
-     "id": "afd3fB3cyHNZt2-wkMf8m",
-     "navn": "Eplejuice",
-     "beskrivelse": "1 l Cevita + pant\n29/L",
-     "butikk": "Bunnpris",
-     "farge": "#fff200",
-     "pris": 29,
-     "enhetspris": 29,
-     "enhet": "l",
-     "fra": "2026-12-20T23:00:00+00:00",
-     "til": "2026-12-24T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-replacement-I4clD_CF-9.webp&w=300&x1r=0.201&x2r=0.291&y1r=0.457&y2r=0.612&s=5da1a948bb93b986ec7e5f493d853859",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FcJtTWEfq%2Fp-replacement-I4clD_CF-9.webp&w=1000&x1r=0.201&x2r=0.291&y1r=0.457&y2r=0.612&s=143b07c77bcf37c6b14d6ca0687dd881",
-     "url": "https://etilbudsavis.no/Bunnpris?publication=cJtTWEfq&offer=afd3fB3cyHNZt2-wkMf8m"
+     "fra": "2026-12-27T23:00:00+00:00",
+     "til": "2026-12-31T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-9.webp&w=300&x1r=0.028&x2r=0.478&y1r=0.505&y2r=0.752&s=f9b93378d85215102595c1d55c1a4d0f",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-9.webp&w=1000&x1r=0.028&x2r=0.478&y1r=0.505&y2r=0.752&s=d39fc1cbfd62fc77c8caf94f65aa275a",
+     "url": "https://etilbudsavis.no/MENY?publication=N7llx6GE&offer=lF6DE19xRBJH1cscot3SS"
     }
    ]
   },
@@ -147,6 +147,21 @@
      "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKkUFM8IA%2Fp-6.webp&w=300&x1r=0.15&x2r=0.64&y1r=0.48&y2r=0.66&s=aefb09d09e4a065da6dd05b9c421d20e",
      "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKkUFM8IA%2Fp-6.webp&w=1000&x1r=0.15&x2r=0.64&y1r=0.48&y2r=0.66&s=97e6295504d8477c55439aba2efe32ad",
      "url": "https://etilbudsavis.no/REMA-1000?publication=KkUFM8IA&offer=Q7rxld9qmtcQt3hOITYFE"
+    },
+    {
+     "id": "Mif13yWgzUkCVIK-YNYXN",
+     "navn": "Kålrotstappe",
+     "beskrivelse": "Fersk kålrotstappe laget på tradisjonelt vis med norsk kålrot og meierismør.\n1KG, GRØNN&FRISK",
+     "butikk": "MENY",
+     "farge": "#dd233d",
+     "pris": 39.9,
+     "enhetspris": 39.9,
+     "enhet": "kg",
+     "fra": "2026-12-27T23:00:00+00:00",
+     "til": "2026-12-31T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=300&x1r=0.028&x2r=0.414&y1r=0.489&y2r=0.725&s=b950220c35f71cf17f4223b62d6c2350",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=1000&x1r=0.028&x2r=0.414&y1r=0.489&y2r=0.725&s=2d66d9d36ca1e5cbee608ba0ed1940bf",
+     "url": "https://etilbudsavis.no/MENY?publication=N7llx6GE&offer=Mif13yWgzUkCVIK-YNYXN"
     }
    ]
   }

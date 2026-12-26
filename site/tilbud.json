@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-25T11:31:18.582631+00:00",
+ "generert": "2026-12-26T10:58:26.950195+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -83,6 +83,19 @@
    "feil": false,
    "tilbud": [
     {
+     "id": "JsjuZKW8muvWqEoREZD6U",
+     "navn": "Musserende drikke",
+     "beskrivelse": "Noe friskt og sprudlende i glasset passer godt til det salte og kraftige pinnekjøttet. Prøv musserende eplemost fra Blaane, eple og kirsebær fra Askim eller Margaret og Emma sprudlende fra Balholm.\nEPLE&KIRSEBÆR, ASKIM/ MARGARET&EMMA, BALHOLM (93,20/L)\nFØRPRIS 79,90-95,00",
+     "butikk": "MENY",
+     "farge": "#dd233d",
+     "pris": 69.9,
+     "fra": "2026-12-27T23:00:00+00:00",
+     "til": "2026-12-31T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=300&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=70249e169e5afe241e93b9afdcfc4428",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=1000&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=0c1103fc5208be235f52d9ba9fbd55c1",
+     "url": "https://etilbudsavis.no/MENY?publication=N7llx6GE&offer=JsjuZKW8muvWqEoREZD6U"
+    },
+    {
      "id": "ACFKoMxiLWEQLZ2UtxZDi",
      "navn": "Eplejuice",
      "beskrivelse": "+ pant\n1 l Cevita + pant\n29/L",
@@ -96,19 +109,6 @@
      "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FjnHN98_J%2Fp-9.webp&w=300&x1r=0.198&x2r=0.292&y1r=0.457&y2r=0.614&s=523e33bcdc718fd352d2cb1defd07b4f",
      "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FjnHN98_J%2Fp-9.webp&w=1000&x1r=0.198&x2r=0.292&y1r=0.457&y2r=0.614&s=5df866cdf0b30330acb2848e5548b651",
      "url": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J&offer=ACFKoMxiLWEQLZ2UtxZDi"
-    },
-    {
-     "id": "JsjuZKW8muvWqEoREZD6U",
-     "navn": "Musserende drikke",
-     "beskrivelse": "Noe friskt og sprudlende i glasset passer godt til det salte og kraftige pinnekjøttet. Prøv musserende eplemost fra Blaane, eple og kirsebær fra Askim eller Margaret og Emma sprudlende fra Balholm.\nEPLE&KIRSEBÆR, ASKIM/ MARGARET&EMMA, BALHOLM (93,20/L)\nFØRPRIS 79,90-95,00",
-     "butikk": "MENY",
-     "farge": "#dd233d",
-     "pris": 69.9,
-     "fra": "2026-12-27T23:00:00+00:00",
-     "til": "2026-12-31T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=300&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=70249e169e5afe241e93b9afdcfc4428",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=1000&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=0c1103fc5208be235f52d9ba9fbd55c1",
-     "url": "https://etilbudsavis.no/MENY?publication=N7llx6GE&offer=JsjuZKW8muvWqEoREZD6U"
     },
     {
      "id": "lF6DE19xRBJH1cscot3SS",

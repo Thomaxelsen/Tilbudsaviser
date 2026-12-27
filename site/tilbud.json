@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-27T11:09:22.932822+00:00",
+ "generert": "2026-12-27T18:28:50.351670+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -105,7 +105,7 @@
      "url": "https://etilbudsavis.no/Coop-Mega?publication=HYSnvtF-&offer=rvCSRFTVNLTqtvX57bMg_"
     },
     {
-     "id": "8C4d8aCX83Q4tyrgFqUYH",
+     "id": "5yZ1T5eT_Fl6SU9drBT0H",
      "navn": "Et stort utvalg peppes-produkter",
      "beskrivelse": "Fra 50 g pr. stk",
      "butikk": "Bunnpris",
@@ -113,9 +113,9 @@
      "rabatt_prosent": 50,
      "fra": "2026-12-27T23:00:00+00:00",
      "til": "2027-01-03T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-11.webp&w=300&x1r=0.03&x2r=0.97&y1r=0.04&y2r=0.93&s=1b6ca69877905c08d6994925e70d4449",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-11.webp&w=1000&x1r=0.03&x2r=0.97&y1r=0.04&y2r=0.93&s=2fca2b2d73ae2f3bf4848a99b3991286",
-     "url": "https://etilbudsavis.no/Bunnpris?publication=tGSpcnXZ&offer=8C4d8aCX83Q4tyrgFqUYH"
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-1.webp&w=300&x1r=0.03&x2r=0.52&y1r=0.17&y2r=0.49&s=83f573181b5646d36b792b3dd1f7ee1d",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-1.webp&w=1000&x1r=0.03&x2r=0.52&y1r=0.17&y2r=0.49&s=b91e73ffef1700688c59b09eec8ebe58",
+     "url": "https://etilbudsavis.no/Bunnpris?publication=tGSpcnXZ&offer=5yZ1T5eT_Fl6SU9drBT0H"
     }
    ]
   },
@@ -139,19 +139,6 @@
    "feil": false,
    "tilbud": [
     {
-     "id": "JsjuZKW8muvWqEoREZD6U",
-     "navn": "Musserende drikke",
-     "beskrivelse": "Noe friskt og sprudlende i glasset passer godt til det salte og kraftige pinnekjøttet. Prøv musserende eplemost fra Blaane, eple og kirsebær fra Askim eller Margaret og Emma sprudlende fra Balholm.\nEPLE&KIRSEBÆR, ASKIM/ MARGARET&EMMA, BALHOLM (93,20/L)\nFØRPRIS 79,90-95,00",
-     "butikk": "MENY",
-     "farge": "#dd233d",
-     "pris": 69.9,
-     "fra": "2026-12-27T23:00:00+00:00",
-     "til": "2026-12-31T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=300&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=70249e169e5afe241e93b9afdcfc4428",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=1000&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=0c1103fc5208be235f52d9ba9fbd55c1",
-     "url": "https://etilbudsavis.no/MENY?publication=N7llx6GE&offer=JsjuZKW8muvWqEoREZD6U"
-    },
-    {
      "id": "2KZl8xkUmRovXdvjRzYP2",
      "navn": "Eplejuice",
      "beskrivelse": "+ pant\n1 l Cevita + pant\n29/L",
@@ -165,6 +152,19 @@
      "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-7.webp&w=300&x1r=0.201&x2r=0.292&y1r=0.456&y2r=0.615&s=ed31ed561712b628ee4cdfcfa7074f31",
      "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-7.webp&w=1000&x1r=0.201&x2r=0.292&y1r=0.456&y2r=0.615&s=ab528e3eec95ba9bcc8bc063fed9994a",
      "url": "https://etilbudsavis.no/Bunnpris?publication=tGSpcnXZ&offer=2KZl8xkUmRovXdvjRzYP2"
+    },
+    {
+     "id": "JsjuZKW8muvWqEoREZD6U",
+     "navn": "Musserende drikke",
+     "beskrivelse": "Noe friskt og sprudlende i glasset passer godt til det salte og kraftige pinnekjøttet. Prøv musserende eplemost fra Blaane, eple og kirsebær fra Askim eller Margaret og Emma sprudlende fra Balholm.\nEPLE&KIRSEBÆR, ASKIM/ MARGARET&EMMA, BALHOLM (93,20/L)\nFØRPRIS 79,90-95,00",
+     "butikk": "MENY",
+     "farge": "#dd233d",
+     "pris": 69.9,
+     "fra": "2026-12-27T23:00:00+00:00",
+     "til": "2026-12-31T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=300&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=70249e169e5afe241e93b9afdcfc4428",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=1000&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=0c1103fc5208be235f52d9ba9fbd55c1",
+     "url": "https://etilbudsavis.no/MENY?publication=N7llx6GE&offer=JsjuZKW8muvWqEoREZD6U"
     },
     {
      "id": "ACFKoMxiLWEQLZ2UtxZDi",

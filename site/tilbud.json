@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-27T18:28:50.351670+00:00",
+ "generert": "2026-12-28T13:05:01.465224+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -37,21 +37,6 @@
      "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-7.webp&w=300&x1r=0.414&x2r=0.551&y1r=0.463&y2r=0.618&s=15f9541caa0b6b503bd3d924cd10b1f2",
      "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-7.webp&w=1000&x1r=0.414&x2r=0.551&y1r=0.463&y2r=0.618&s=d74d8f7e5666cefabc313afc0d1a723a",
      "url": "https://etilbudsavis.no/Bunnpris?publication=tGSpcnXZ&offer=G9UWV4lDdXgLh8OY7AYXG"
-    },
-    {
-     "id": "9ydXEW9u2sBKRuZTex70b",
-     "navn": "Sjokonøtt",
-     "beskrivelse": "350 g Freia pr. stk\n111,43/KG",
-     "butikk": "Bunnpris",
-     "farge": "#fff200",
-     "pris": 39,
-     "enhetspris": 111.43,
-     "enhet": "kg",
-     "fra": "2026-12-24T23:00:00+00:00",
-     "til": "2026-12-27T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FjnHN98_J%2Fp-9.webp&w=300&x1r=0.413&x2r=0.548&y1r=0.463&y2r=0.614&s=3abc2e21abb65a611f65b8818ab8e792",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FjnHN98_J%2Fp-9.webp&w=1000&x1r=0.413&x2r=0.548&y1r=0.463&y2r=0.614&s=4a63b0a40134271586bcbd5d3def3777",
-     "url": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J&offer=9ydXEW9u2sBKRuZTex70b"
     }
    ]
   },
@@ -59,23 +44,6 @@
    "navn": "Peppes Pepperoni",
    "feil": false,
    "tilbud": [
-    {
-     "id": "uv3HgLBc6KZIeTMUu8N5I",
-     "navn": "Peppes pizza",
-     "beskrivelse": "570 g, Triple meat, fryst, pr. kg 70,00",
-     "butikk": "KIWI",
-     "farge": "#50b848",
-     "pris": 39.9,
-     "forpris": 67.9,
-     "rabatt_prosent": 41,
-     "enhetspris": 70.0,
-     "enhet": "kg",
-     "fra": "2026-12-20T23:00:00+00:00",
-     "til": "2026-12-27T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FhwLFXbif%2Fp-replacement-1kfoIRrV-12.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.31&y2r=0.6&s=7a52d578e4a3673e2b5da9463817dbe2",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FhwLFXbif%2Fp-replacement-1kfoIRrV-12.webp&w=1000&x1r=0.65&x2r=0.98&y1r=0.31&y2r=0.6&s=cba099d20fe2fd7418b79b30c4aa0dec",
-     "url": "https://etilbudsavis.no/KIWI?publication=hwLFXbif&offer=uv3HgLBc6KZIeTMUu8N5I"
-    },
     {
      "id": "gukKek29nj5wMmJCieSg_",
      "navn": "Peppes Pizza",
@@ -165,21 +133,6 @@
      "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=300&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=70249e169e5afe241e93b9afdcfc4428",
      "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=1000&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=0c1103fc5208be235f52d9ba9fbd55c1",
      "url": "https://etilbudsavis.no/MENY?publication=N7llx6GE&offer=JsjuZKW8muvWqEoREZD6U"
-    },
-    {
-     "id": "ACFKoMxiLWEQLZ2UtxZDi",
-     "navn": "Eplejuice",
-     "beskrivelse": "+ pant\n1 l Cevita + pant\n29/L",
-     "butikk": "Bunnpris",
-     "farge": "#fff200",
-     "pris": 29,
-     "enhetspris": 29,
-     "enhet": "l",
-     "fra": "2026-12-24T23:00:00+00:00",
-     "til": "2026-12-27T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FjnHN98_J%2Fp-9.webp&w=300&x1r=0.198&x2r=0.292&y1r=0.457&y2r=0.614&s=523e33bcdc718fd352d2cb1defd07b4f",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FjnHN98_J%2Fp-9.webp&w=1000&x1r=0.198&x2r=0.292&y1r=0.457&y2r=0.614&s=5df866cdf0b30330acb2848e5548b651",
-     "url": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J&offer=ACFKoMxiLWEQLZ2UtxZDi"
     },
     {
      "id": "Kqo_f6p1tETwdqF1yXsB9",

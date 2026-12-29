@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-29T12:32:01.569335+00:00",
+ "generert": "2026-12-29T20:46:57.651919+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -55,8 +55,8 @@
      "enhet": "kg",
      "fra": "2026-12-27T23:00:00+00:00",
      "til": "2026-12-31T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-6.webp&w=300&x1r=0.06&x2r=0.94&y1r=0.11&y2r=0.91&s=1f6549bad4b7ab402a28553755b59102",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-6.webp&w=1000&x1r=0.06&x2r=0.94&y1r=0.11&y2r=0.91&s=98861f024b32990adcaba1a7c2952a0d",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-replacement-9m01JyqG-6.webp&w=300&x1r=0.06&x2r=0.94&y1r=0.11&y2r=0.91&s=7340f0fb45fc4a87b284b9252fa2abce",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-replacement-9m01JyqG-6.webp&w=1000&x1r=0.06&x2r=0.94&y1r=0.11&y2r=0.91&s=42f8a814afb7f8529e6ceb222b6924dc",
      "url": "https://etilbudsavis.no/SPAR?publication=Yfuqw7Hf&offer=gukKek29nj5wMmJCieSg_"
     },
     {
@@ -73,7 +73,7 @@
      "url": "https://etilbudsavis.no/Coop-Mega?publication=HYSnvtF-&offer=rvCSRFTVNLTqtvX57bMg_"
     },
     {
-     "id": "5yZ1T5eT_Fl6SU9drBT0H",
+     "id": "8C4d8aCX83Q4tyrgFqUYH",
      "navn": "Et stort utvalg peppes-produkter",
      "beskrivelse": "Fra 50 g pr. stk",
      "butikk": "Bunnpris",
@@ -81,9 +81,9 @@
      "rabatt_prosent": 50,
      "fra": "2026-12-27T23:00:00+00:00",
      "til": "2027-01-03T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-replacement-GsBD35R0-1.webp&w=300&x1r=0.03&x2r=0.52&y1r=0.17&y2r=0.49&s=24895109caf948b0ecc8f58c475ebca4",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-replacement-GsBD35R0-1.webp&w=1000&x1r=0.03&x2r=0.52&y1r=0.17&y2r=0.49&s=7de305acb8503108af756a6f67c41af5",
-     "url": "https://etilbudsavis.no/Bunnpris?publication=tGSpcnXZ&offer=5yZ1T5eT_Fl6SU9drBT0H"
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-replacement-GsBD35R0-11.webp&w=300&x1r=0.03&x2r=0.97&y1r=0.04&y2r=0.93&s=6e3b8b648e1cf88111fc4a1e4b7aa906",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-replacement-GsBD35R0-11.webp&w=1000&x1r=0.03&x2r=0.97&y1r=0.04&y2r=0.93&s=697cc861b6eb96a1ea49b7795277080a",
+     "url": "https://etilbudsavis.no/Bunnpris?publication=tGSpcnXZ&offer=8C4d8aCX83Q4tyrgFqUYH"
     }
    ]
   },
@@ -147,8 +147,8 @@
      "enhet": "l",
      "fra": "2026-12-27T23:00:00+00:00",
      "til": "2026-12-31T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-2.webp&w=300&x1r=0.72&x2r=0.94&y1r=0.13&y2r=0.43&s=60ed0c7430a1fe2a750837c191294b1a",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-2.webp&w=1000&x1r=0.72&x2r=0.94&y1r=0.13&y2r=0.43&s=f21b5e2ada3ec826aa7dc10310025459",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-replacement-9m01JyqG-2.webp&w=300&x1r=0.72&x2r=0.94&y1r=0.13&y2r=0.43&s=869276655872472de6d483dfb13ebc75",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-replacement-9m01JyqG-2.webp&w=1000&x1r=0.72&x2r=0.94&y1r=0.13&y2r=0.43&s=3b2c5c0fabc01319864b66924ce1eccb",
      "url": "https://etilbudsavis.no/SPAR?publication=Yfuqw7Hf&offer=Kqo_f6p1tETwdqF1yXsB9"
     },
     {

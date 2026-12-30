@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-30T11:52:33.497748+00:00",
+ "generert": "2026-12-30T20:14:09.216099+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -120,21 +120,6 @@
      "url": "https://etilbudsavis.no/MENY?publication=N7llx6GE&offer=JsjuZKW8muvWqEoREZD6U"
     },
     {
-     "id": "2KZl8xkUmRovXdvjRzYP2",
-     "navn": "Eplejuice",
-     "beskrivelse": "+ pant\n1 l Cevita + pant\n29/L",
-     "butikk": "Bunnpris",
-     "farge": "#fff200",
-     "pris": 29,
-     "enhetspris": 29,
-     "enhet": "l",
-     "fra": "2026-12-27T23:00:00+00:00",
-     "til": "2027-01-03T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-replacement-GsBD35R0-7.webp&w=300&x1r=0.201&x2r=0.292&y1r=0.456&y2r=0.615&s=9e48d03ff19f7cc0bf6c69377ce95d3f",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-replacement-GsBD35R0-7.webp&w=1000&x1r=0.201&x2r=0.292&y1r=0.456&y2r=0.615&s=a41346207af1d2a3d6ee36fd7ece0532",
-     "url": "https://etilbudsavis.no/Bunnpris?publication=tGSpcnXZ&offer=2KZl8xkUmRovXdvjRzYP2"
-    },
-    {
      "id": "Kqo_f6p1tETwdqF1yXsB9",
      "navn": "Eplemost Aroma",
      "beskrivelse": "0,75 l 72,71/liter Førpris: 77,90",
@@ -150,6 +135,21 @@
      "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-replacement-9m01JyqG-2.webp&w=300&x1r=0.72&x2r=0.94&y1r=0.13&y2r=0.43&s=869276655872472de6d483dfb13ebc75",
      "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-replacement-9m01JyqG-2.webp&w=1000&x1r=0.72&x2r=0.94&y1r=0.13&y2r=0.43&s=3b2c5c0fabc01319864b66924ce1eccb",
      "url": "https://etilbudsavis.no/SPAR?publication=Yfuqw7Hf&offer=Kqo_f6p1tETwdqF1yXsB9"
+    },
+    {
+     "id": "2KZl8xkUmRovXdvjRzYP2",
+     "navn": "Eplejuice",
+     "beskrivelse": "+ pant\n1 l Cevita + pant\n29/L",
+     "butikk": "Bunnpris",
+     "farge": "#fff200",
+     "pris": 29,
+     "enhetspris": 29,
+     "enhet": "l",
+     "fra": "2026-12-27T23:00:00+00:00",
+     "til": "2027-01-03T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-replacement-GsBD35R0-7.webp&w=300&x1r=0.201&x2r=0.292&y1r=0.456&y2r=0.615&s=9e48d03ff19f7cc0bf6c69377ce95d3f",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-replacement-GsBD35R0-7.webp&w=1000&x1r=0.201&x2r=0.292&y1r=0.456&y2r=0.615&s=a41346207af1d2a3d6ee36fd7ece0532",
+     "url": "https://etilbudsavis.no/Bunnpris?publication=tGSpcnXZ&offer=2KZl8xkUmRovXdvjRzYP2"
     },
     {
      "id": "lF6DE19xRBJH1cscot3SS",

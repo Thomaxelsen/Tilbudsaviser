@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-31T12:18:44.800236+00:00",
+ "generert": "2027-01-01T12:48:11.533518+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -44,21 +44,6 @@
    "navn": "Peppes Pepperoni",
    "feil": false,
    "tilbud": [
-    {
-     "id": "gukKek29nj5wMmJCieSg_",
-     "navn": "Peppes Pizza",
-     "beskrivelse": "et utvalg, 500–570 g 122,63–139,80/kg\nFørpris: 82,90–95,90",
-     "butikk": "SPAR",
-     "farge": "#dc1e21",
-     "pris": 69.9,
-     "enhetspris": 139.8,
-     "enhet": "kg",
-     "fra": "2026-12-27T23:00:00+00:00",
-     "til": "2026-12-31T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-replacement-9m01JyqG-6.webp&w=300&x1r=0.06&x2r=0.94&y1r=0.11&y2r=0.91&s=7340f0fb45fc4a87b284b9252fa2abce",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-replacement-9m01JyqG-6.webp&w=1000&x1r=0.06&x2r=0.94&y1r=0.11&y2r=0.91&s=42f8a814afb7f8529e6ceb222b6924dc",
-     "url": "https://etilbudsavis.no/SPAR?publication=Yfuqw7Hf&offer=gukKek29nj5wMmJCieSg_"
-    },
     {
      "id": "rvCSRFTVNLTqtvX57bMg_",
      "navn": "Peppes fersk",
@@ -107,51 +92,6 @@
    "feil": false,
    "tilbud": [
     {
-     "id": "JsjuZKW8muvWqEoREZD6U",
-     "navn": "Musserende drikke",
-     "beskrivelse": "Noe friskt og sprudlende i glasset passer godt til det salte og kraftige pinnekjøttet. Prøv musserende eplemost fra Blaane, eple og kirsebær fra Askim eller Margaret og Emma sprudlende fra Balholm.\nEPLE&KIRSEBÆR, ASKIM/ MARGARET&EMMA, BALHOLM (93,20/L)\nFØRPRIS 79,90-95,00",
-     "butikk": "MENY",
-     "farge": "#dd233d",
-     "pris": 69.9,
-     "fra": "2026-12-27T23:00:00+00:00",
-     "til": "2026-12-31T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=300&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=70249e169e5afe241e93b9afdcfc4428",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=1000&x1r=0.028&x2r=0.929&y1r=0.735&y2r=0.975&s=0c1103fc5208be235f52d9ba9fbd55c1",
-     "url": "https://etilbudsavis.no/MENY?publication=N7llx6GE&offer=JsjuZKW8muvWqEoREZD6U"
-    },
-    {
-     "id": "Kqo_f6p1tETwdqF1yXsB9",
-     "navn": "Eplemost Aroma",
-     "beskrivelse": "0,75 l 72,71/liter Førpris: 77,90",
-     "butikk": "SPAR",
-     "farge": "#dc1e21",
-     "pris": 54.53,
-     "forpris": 77.9,
-     "rabatt_prosent": 30,
-     "enhetspris": 72.71,
-     "enhet": "l",
-     "fra": "2026-12-27T23:00:00+00:00",
-     "til": "2026-12-31T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-replacement-9m01JyqG-2.webp&w=300&x1r=0.72&x2r=0.94&y1r=0.13&y2r=0.43&s=869276655872472de6d483dfb13ebc75",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYfuqw7Hf%2Fp-replacement-9m01JyqG-2.webp&w=1000&x1r=0.72&x2r=0.94&y1r=0.13&y2r=0.43&s=3b2c5c0fabc01319864b66924ce1eccb",
-     "url": "https://etilbudsavis.no/SPAR?publication=Yfuqw7Hf&offer=Kqo_f6p1tETwdqF1yXsB9"
-    },
-    {
-     "id": "lF6DE19xRBJH1cscot3SS",
-     "navn": "Eplemost",
-     "beskrivelse": "3l, Epleblomsten (43,00/l)",
-     "butikk": "MENY",
-     "farge": "#dd233d",
-     "pris": 129,
-     "enhetspris": 43,
-     "enhet": "l",
-     "fra": "2026-12-27T23:00:00+00:00",
-     "til": "2026-12-31T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-9.webp&w=300&x1r=0.028&x2r=0.478&y1r=0.505&y2r=0.752&s=f9b93378d85215102595c1d55c1a4d0f",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-9.webp&w=1000&x1r=0.028&x2r=0.478&y1r=0.505&y2r=0.752&s=d39fc1cbfd62fc77c8caf94f65aa275a",
-     "url": "https://etilbudsavis.no/MENY?publication=N7llx6GE&offer=lF6DE19xRBJH1cscot3SS"
-    },
-    {
      "id": "2KZl8xkUmRovXdvjRzYP2",
      "navn": "Eplejuice",
      "beskrivelse": "+ pant\n1 l Cevita + pant\n29/L",
@@ -165,29 +105,30 @@
      "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-replacement-GsBD35R0-7.webp&w=300&x1r=0.201&x2r=0.292&y1r=0.456&y2r=0.615&s=9e48d03ff19f7cc0bf6c69377ce95d3f",
      "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtGSpcnXZ%2Fp-replacement-GsBD35R0-7.webp&w=1000&x1r=0.201&x2r=0.292&y1r=0.456&y2r=0.615&s=a41346207af1d2a3d6ee36fd7ece0532",
      "url": "https://etilbudsavis.no/Bunnpris?publication=tGSpcnXZ&offer=2KZl8xkUmRovXdvjRzYP2"
+    },
+    {
+     "id": "0HVMgyLTXP8De2pAxBur_",
+     "navn": "Sunniva eplejuice",
+     "beskrivelse": "Tine, 1,75 l, 22,23 pr. l",
+     "butikk": "REMA 1000",
+     "farge": "#ffffff",
+     "pris": 38.9,
+     "forpris": 43.6,
+     "rabatt_prosent": 11,
+     "enhetspris": 22.23,
+     "enhet": "l",
+     "fra": "2026-12-31T23:00:00+00:00",
+     "til": "2027-06-06T21:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F9yy8On30%2Fp-11.webp&w=300&x1r=0.41&x2r=0.69&y1r=0.395&y2r=0.66&s=67188eaf6714ed89d4aeef3f0ab4fb1e",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F9yy8On30%2Fp-11.webp&w=1000&x1r=0.41&x2r=0.69&y1r=0.395&y2r=0.66&s=52c17220858dd7ac40211056d890b051",
+     "url": "https://etilbudsavis.no/REMA-1000?publication=9yy8On30&offer=0HVMgyLTXP8De2pAxBur_"
     }
    ]
   },
   {
    "navn": "Smør",
    "feil": false,
-   "tilbud": [
-    {
-     "id": "Mif13yWgzUkCVIK-YNYXN",
-     "navn": "Kålrotstappe",
-     "beskrivelse": "Fersk kålrotstappe laget på tradisjonelt vis med norsk kålrot og meierismør.\n1KG, GRØNN&FRISK",
-     "butikk": "MENY",
-     "farge": "#dd233d",
-     "pris": 39.9,
-     "enhetspris": 39.9,
-     "enhet": "kg",
-     "fra": "2026-12-27T23:00:00+00:00",
-     "til": "2026-12-31T22:59:59+00:00",
-     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=300&x1r=0.028&x2r=0.414&y1r=0.489&y2r=0.725&s=b950220c35f71cf17f4223b62d6c2350",
-     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=1000&x1r=0.028&x2r=0.414&y1r=0.489&y2r=0.725&s=2d66d9d36ca1e5cbee608ba0ed1940bf",
-     "url": "https://etilbudsavis.no/MENY?publication=N7llx6GE&offer=Mif13yWgzUkCVIK-YNYXN"
-    }
-   ]
+   "tilbud": []
   }
  ]
 }

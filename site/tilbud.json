@@ -1,5 +1,5 @@
 {
- "generert": "2027-01-01T12:48:11.533518+00:00",
+ "generert": "2027-01-02T11:29:03.895121+00:00",
  "sted": "Oslo",
  "sok_totalt": 19,
  "sok_feilet": 0,
@@ -44,6 +44,21 @@
    "navn": "Peppes Pepperoni",
    "feil": false,
    "tilbud": [
+    {
+     "id": "QJHGHhT7WBKq98lM7EYF4",
+     "navn": "Pepperoni/kjøttboller",
+     "beskrivelse": "70-120 g, Peppes, pr. kg 249,17-427,14",
+     "butikk": "KIWI",
+     "farge": "#50b848",
+     "pris": 29.9,
+     "enhetspris": 427.14,
+     "enhet": "kg",
+     "fra": "2027-01-01T23:00:00+00:00",
+     "til": "2027-01-10T22:59:59+00:00",
+     "bilde": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FGn5g8tfo%2Fp-15.webp&w=300&x1r=0.015&x2r=0.345&y1r=0.582&y2r=0.932&s=c9582ad5361fca9b1e16abd4574664a6",
+     "bilde_stor": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FGn5g8tfo%2Fp-15.webp&w=1000&x1r=0.015&x2r=0.345&y1r=0.582&y2r=0.932&s=9900aefb2a1793fd078deefd727a22b9",
+     "url": "https://etilbudsavis.no/KIWI?publication=Gn5g8tfo&offer=QJHGHhT7WBKq98lM7EYF4"
+    },
     {
      "id": "rvCSRFTVNLTqtvX57bMg_",
      "navn": "Peppes fersk",
